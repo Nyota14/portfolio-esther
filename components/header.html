@@ -1,0 +1,120 @@
+<header class="sticky top-0 z-50 safe-top border-b border-slate-900/10 dark:border-white/10 bg-paper/80 dark:bg-night/75 backdrop-blur-xl">
+  <nav class="max-w-6xl mx-auto px-4" aria-label="Navigation principale">
+    <div class="flex items-center justify-between h-16">
+
+      <!-- Logo + nom -->
+      <a href="index.html" class="group flex items-center gap-3 font-bold" aria-label="Retour à l’accueil — MWILAMBWE NYOTA Esther">
+        <!-- Fleur violette personnalisée -->
+        <span class="relative inline-flex w-10 h-10 items-center justify-center rounded-2xl bg-white/70 dark:bg-white/10 border border-violet-200/80 dark:border-violet-300/20 shadow-sm overflow-hidden">
+          <svg viewBox="0 0 64 64" class="w-8 h-8 transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" aria-hidden="true">
+            <defs>
+              <linearGradient id="flowerPetal" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#f0abfc"/>
+                <stop offset="0.45" stop-color="#a855f7"/>
+                <stop offset="1" stop-color="#6d28d9"/>
+              </linearGradient>
+
+              <linearGradient id="flowerCenter" x1="24" y1="22" x2="40" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#fde68a"/>
+                <stop offset="1" stop-color="#f97316"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Pétales -->
+            <path d="M32 6c6.2 7.1 6.2 13.5 0 20.2C25.8 19.5 25.8 13.1 32 6Z" fill="url(#flowerPetal)"/>
+            <path d="M53.7 21.5c-1 9.4-5.5 13.9-14.7 14.9C38 27.2 42.5 22.6 53.7 21.5Z" fill="url(#flowerPetal)" opacity=".95"/>
+            <path d="M45.4 56.3c-8.6-3.9-11.3-9.7-8.6-18.5C45.5 40.5 49 46.1 45.4 56.3Z" fill="url(#flowerPetal)" opacity=".92"/>
+            <path d="M18.6 56.3c-3.6-10.2-.1-15.8 8.6-18.5C29.9 46.6 27.2 52.4 18.6 56.3Z" fill="url(#flowerPetal)" opacity=".92"/>
+            <path d="M10.3 21.5C21.5 22.6 26 27.2 25 36.4C15.8 35.4 11.3 30.9 10.3 21.5Z" fill="url(#flowerPetal)" opacity=".95"/>
+
+            <!-- Centre -->
+            <circle cx="32" cy="32" r="8.5" fill="url(#flowerCenter)"/>
+            <circle cx="32" cy="32" r="3.2" fill="#fff7ed" opacity=".85"/>
+          </svg>
+        </span>
+
+        <span class="leading-tight">
+          MWILAMBWE<br class="hidden sm:block">
+          <span class="text-moss dark:text-emerald-300">NYOTA Esther</span>
+        </span>
+      </a>
+
+      <!-- Navigation desktop -->
+      <div class="hidden md:flex items-center gap-1 rounded-full border border-slate-900/10 dark:border-white/10 bg-white/45 dark:bg-white/5 p-1">
+        <a href="index.html" class="px-4 py-2 rounded-full text-sm hover:bg-white/80 dark:hover:bg-white/10 transition">
+          Accueil
+        </a>
+
+        <a href="projets.html" class="px-4 py-2 rounded-full text-sm hover:bg-white/80 dark:hover:bg-white/10 transition">
+          Projets
+        </a>
+
+        <a href="etudes-de-cas.html" class="px-4 py-2 rounded-full text-sm hover:bg-white/80 dark:hover:bg-white/10 transition">
+          Études
+        </a>
+
+        <a href="competences.html" class="px-4 py-2 rounded-full text-sm hover:bg-white/80 dark:hover:bg-white/10 transition">
+          Compétences
+        </a>
+
+        <a href="articles.html" class="px-4 py-2 rounded-full text-sm hover:bg-white/80 dark:hover:bg-white/10 transition">
+          Articles
+        </a>
+
+        <a href="contact.html" class="px-4 py-2 rounded-full text-sm hover:bg-white/80 dark:hover:bg-white/10 transition">
+          Contact
+        </a>
+      </div>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2">
+        <a href="cv/MWILAMBWE-NYOTA-ESTHER-CV.pdf" class="hidden sm:inline-flex items-center rounded-full px-4 py-2 bg-ink text-white hover:bg-mossDark dark:bg-white dark:text-night dark:hover:bg-emerald-100 transition text-sm font-semibold">
+          CV
+        </a>
+
+        <button id="themeBtn" type="button" aria-label="Changer de thème" aria-pressed="false" class="inline-flex items-center justify-center rounded-full w-10 h-10 border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 hover:bg-white dark:hover:bg-white/10 transition">
+          <span id="themeIcon">☾</span>
+        </button>
+
+        <button id="navBtn" type="button" class="md:hidden inline-flex items-center justify-center rounded-full border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 w-10 h-10" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Menu mobile -->
+  <div id="mobileNav" class="md:hidden hidden border-t border-slate-900/10 dark:border-white/10 bg-cream/95 dark:bg-night/95 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-1">
+      <a class="py-3 px-3 rounded-xl hover:bg-slate-900/5 dark:hover:bg-white/10" href="index.html">
+        Accueil
+      </a>
+
+      <a class="py-3 px-3 rounded-xl hover:bg-slate-900/5 dark:hover:bg-white/10" href="projets.html">
+        Projets
+      </a>
+
+      <a class="py-3 px-3 rounded-xl hover:bg-slate-900/5 dark:hover:bg-white/10" href="etudes-de-cas.html">
+        Études de cas
+      </a>
+
+      <a class="py-3 px-3 rounded-xl hover:bg-slate-900/5 dark:hover:bg-white/10" href="competences.html">
+        Compétences
+      </a>
+
+      <a class="py-3 px-3 rounded-xl hover:bg-slate-900/5 dark:hover:bg-white/10" href="articles.html">
+        Articles
+      </a>
+
+      <a class="py-3 px-3 rounded-xl hover:bg-slate-900/5 dark:hover:bg-white/10" href="contact.html">
+        Contact
+      </a>
+
+      <a href="cv/MWILAMBWE-NYOTA-ESTHER-CV.pdf" class="mt-2 inline-flex items-center justify-center rounded-full px-4 py-3 bg-ink text-white dark:bg-white dark:text-night font-semibold">
+        Télécharger le CV
+      </a>
+    </div>
+  </div>
+</header>

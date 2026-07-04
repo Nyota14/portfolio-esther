@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+
+  <!-- Viewport mobile + encoche -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Portfolio — MWILAMBWE NYOTA Esther</title>
+  <meta name="description" content="Portfolio de MWILAMBWE NYOTA Esther — Développeuse & Sécurité Informatique. Projets PHP, Laravel, PAM, gestion de stock, task management et rendez-vous médical.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://exemple.com/">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Pré-thème : évite le clignotement au chargement -->
+  <script>
+    (function () {
+      const stored = localStorage.getItem('theme');
+      if (stored === 'dark') document.documentElement.classList.add('dark');
+      else document.documentElement.classList.remove('dark');
+    })();
+  </script>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'Avenir', 'Segoe UI', 'Roboto', 'Ubuntu', 'Cantarell', 'Noto Sans', 'Helvetica Neue', 'Arial', 'sans-serif']
+          },
+          colors: {
+            paper: '#f7f1e8',
+            cream: '#fffaf2',
+            ink: '#172033',
+            moss: '#3f6f5f',
+            mossDark: '#24483e',
+            clay: '#b66a45',
+            sand: '#e9dcc9',
+            night: '#0b1120'
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(23, 32, 51, 0.10)',
+            glow: '0 24px 70px rgba(79, 70, 229, 0.18)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS global -->
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Portfolio — MWILAMBWE NYOTA Esther">
+  <meta property="og:description" content="Développeuse & Sécurité Informatique — PHP, Laravel, PAM et projets applicatifs.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="favicon.svg">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://exemple.com/">
+
+  <!-- JSON-LD -->
+ <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "MWILAMBWE NYOTA Esther",
+  "jobTitle": "Développeuse & Ingénieure en Sécurité Informatique",
+  "url": "https://exemple.com",
+  "sameAs": [
+    "https://github.com/Nyota14",
+    "https://www.linkedin.com/in/esther-mwilambwe-aa275a234?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+  ],
+  "knowsAbout": ["PHP", "Laravel", "Sécurité des Systèmes", "PAM", "MySQL", "C#", ".NET"],
+  "image": "favicon.svg",
+  "email": "mailto:mwilambweesther532@gmail.com"
+}
+</script>
+</head>
+
+<body class="font-sans bg-paper text-ink dark:bg-night dark:text-slate-100 antialiased paper-texture">
+  <a href="#contenu" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-slate-900 focus:px-3 focus:py-1 rounded">
+    Aller au contenu
+  </a>
+
+  <!-- En-tête chargé depuis components/header.html -->
+  <div id="site-header"></div>
+
+  <main id="contenu">
+    <!-- HERO -->
+    <section class="relative overflow-hidden">
+      <div class="soft-blob -top-16 -left-20 w-72 h-72 bg-amber-200/70 dark:bg-indigo-700/30"></div>
+      <div class="soft-blob top-40 right-[-5rem] w-96 h-96 bg-emerald-200/60 dark:bg-emerald-600/20"></div>
+
+      <div class="max-w-6xl mx-auto px-4 py-20 sm:py-24">
+        <div class="grid md:grid-cols-[1.15fr_.85fr] gap-12 items-center">
+          <div class="relative">
+            <p class="section-label text-moss dark:text-emerald-300">Portfolio personnel</p>
+
+            <h1 class="mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.04] tracking-tight">
+              Je conçois des applications utiles, propres et sécurisées.
+            </h1>
+
+            <p class="mt-5 max-w-2xl text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
+              Je suis <strong>MWILAMBWE NYOTA Esther</strong>, développeuse orientée
+              <strong>PHP/Laravel</strong> et <strong>sécurité informatique</strong>.
+              J’aime transformer des besoins concrets en solutions simples, fiables et prêtes à évoluer.
+            </p>
+
+            <div class="mt-7 flex flex-wrap gap-3">
+              <a href="#projets" class="inline-flex items-center rounded-full px-5 py-3 bg-moss text-white hover:bg-mossDark transition font-semibold shadow-soft">
+                Voir mes projets
+              </a>
+              <a href="#contact" class="inline-flex items-center rounded-full px-5 py-3 border border-slate-900/15 dark:border-white/15 bg-white/45 dark:bg-white/5 hover:bg-white dark:hover:bg-white/10 transition font-semibold">
+                Me contacter
+              </a>
+            </div>
+
+            <div class="mt-8 grid grid-cols-3 gap-3 max-w-xl">
+              <div class="natural-card rounded-2xl p-4">
+                <div class="text-2xl font-extrabold">4+</div>
+                <p class="text-xs text-slate-600 dark:text-slate-400">projets présentés</p>
+              </div>
+              <div class="natural-card rounded-2xl p-4">
+                <div class="text-2xl font-extrabold">PAM</div>
+                <p class="text-xs text-slate-600 dark:text-slate-400">sécurité & accès</p>
+              </div>
+              <div class="natural-card rounded-2xl p-4">
+                <div class="text-2xl font-extrabold">PHP</div>
+                <p class="text-xs text-slate-600 dark:text-slate-400">Laravel / MySQL</p>
+              </div>
+            </div>
+
+            <div class="mt-7 flex flex-wrap items-center gap-4 text-sm">
+              <a href="https://github.com/Nyota14" class="text-moss dark:text-emerald-300 hover:underline" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/esther-mwilambwe-aa275a234?utm_source=share_via&utm_content=profile&utm_medium=member_ios" class="text-moss dark:text-emerald-300 hover:underline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="mailto:mwilambweesther532@gmail.com" class="text-moss dark:text-emerald-300 hover:underline">Email</a>
+            </div>
+          </div>
+
+          <div class="relative md:justify-self-end">
+            <div class="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-br from-amber-200 via-emerald-200 to-indigo-200 dark:from-indigo-900/70 dark:via-emerald-900/30 dark:to-fuchsia-900/40 blur-xl opacity-70"></div>
+
+            <div class="relative natural-card rounded-[2rem] p-5 sm:p-6">
+              <div class="relative mx-auto w-56 h-64 sm:w-72 sm:h-80 rounded-[1.75rem] overflow-hidden border border-white/70 dark:border-white/10 shadow-soft">
+                <img
+                  src="assets/esther2.jpg"
+                  alt="MWILAMBWE NYOTA Esther — portrait"
+                  class="w-full h-full object-cover"
+                  loading="eager"
+                  fetchpriority="high"
+                  width="288"
+                  height="320">
+              </div>
+
+              <div class="mt-5 flex items-start justify-between gap-4">
+                <div>
+                  <p class="font-bold">MWILAMBWE NYOTA Esther</p>
+                  <p class="text-sm text-slate-600 dark:text-slate-400">Développeuse & Sécurité informatique</p>
+                </div>
+                <span class="shrink-0 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-200 px-3 py-1 text-xs font-semibold">
+                  Disponible
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS EN VEDETTE -->
+    <section id="projets" class="max-w-6xl mx-auto px-4 py-16">
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+        <div>
+          <p class="section-label text-clay dark:text-amber-300">Réalisations</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Projets en vedette</h2>
+          <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-400">
+            Une sélection de projets applicatifs avec une logique métier claire et une base technique solide.
+          </p>
+        </div>
+        <a href="projets.html" class="text-sm font-semibold text-moss dark:text-emerald-300 hover:underline">Tout voir →</a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-9">
+        <!-- SecureAccess -->
+        <article class="group natural-card rounded-[1.5rem] overflow-hidden transition hover:-translate-y-1 hover:shadow-glow">
+          <div class="project-image relative h-48 overflow-hidden">
+            <img src="assets/secureaccess/cover.png" alt="SecureAccess — aperçu de l’interface"
+                 class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"
+                 loading="lazy" width="640" height="240">
+          </div>
+          <div class="p-5 space-y-4">
+            <div>
+              <p class="text-xs font-bold text-moss dark:text-emerald-300 uppercase tracking-[.18em]">Sécurité / PAM</p>
+              <h3 class="mt-1 font-extrabold text-xl">SecureAccess</h3>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-400">
+              Plateforme Laravel pour gérer les rôles, sessions, journaux et alertes de sécurité.
+            </p>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="chip px-2 py-1 rounded-full">Laravel</span>
+              <span class="chip px-2 py-1 rounded-full">MySQL</span>
+              <span class="chip px-2 py-1 rounded-full">Tailwind</span>
+              <span class="chip px-2 py-1 rounded-full">PAM</span>
+            </div>
+            <a href="etude.html?slug=secureaccess" class="inline-flex items-center text-moss dark:text-emerald-300 font-semibold hover:underline">
+              Lire l’étude de cas →
+            </a>
+          </div>
+        </article>
+
+        <!-- Task Management -->
+        <article class="group natural-card rounded-[1.5rem] overflow-hidden transition hover:-translate-y-1 hover:shadow-glow">
+          <div class="project-image relative h-48 overflow-hidden">
+            <img src="assets/taskmanager/cover.png" alt="Task Management — aperçu"
+                 class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"
+                 loading="lazy" width="640" height="240">
+            <span class="absolute top-3 left-3 z-10 text-[11px] px-3 py-1 rounded-full bg-cream/90 text-ink font-bold">Terminé</span>
+          </div>
+          <div class="p-5 space-y-4">
+            <div>
+              <p class="text-xs font-bold text-clay dark:text-amber-300 uppercase tracking-[.18em]">Productivité</p>
+              <h3 class="mt-1 font-extrabold text-xl">Task Management</h3>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-400">
+              Création, attribution et suivi des tâches avec rôles, statuts, progression et filtres.
+            </p>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="chip px-2 py-1 rounded-full">PHP</span>
+              <span class="chip px-2 py-1 rounded-full">MySQL</span>
+              <span class="chip px-2 py-1 rounded-full">Tailwind</span>
+              <span class="chip px-2 py-1 rounded-full">Auth & Rôles</span>
+            </div>
+            <a href="projet.html?slug=task-manager" class="inline-flex items-center text-moss dark:text-emerald-300 font-semibold hover:underline">
+              Voir le détail →
+            </a>
+          </div>
+        </article>
+
+        <!-- Gestion de stock -->
+        <article class="group natural-card rounded-[1.5rem] overflow-hidden transition hover:-translate-y-1 hover:shadow-glow">
+          <div class="project-image relative h-48 overflow-hidden">
+            <img src="assets/stock/cover.png" alt="Gestion de stock — aperçu"
+                 class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"
+                 loading="lazy" width="640" height="240">
+          </div>
+          <div class="p-5 space-y-4">
+            <div>
+              <p class="text-xs font-bold text-indigo-600 dark:text-indigo-300 uppercase tracking-[.18em]">Desktop</p>
+              <h3 class="mt-1 font-extrabold text-xl">Gestion de stock</h3>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-400">
+              Application WinForms avec suivi d’entrées/sorties, utilisateurs et rapports.
+            </p>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="chip px-2 py-1 rounded-full">C#</span>
+              <span class="chip px-2 py-1 rounded-full">.NET</span>
+              <span class="chip px-2 py-1 rounded-full">SQL Server</span>
+            </div>
+            <a href="etude.html?slug=stock" class="inline-flex items-center text-moss dark:text-emerald-300 font-semibold hover:underline">
+              Lire l’étude de cas →
+            </a>
+          </div>
+        </article>
+
+        <!-- Gestion de rendez-vous médical -->
+        <article class="group natural-card rounded-[1.5rem] overflow-hidden transition hover:-translate-y-1 hover:shadow-glow">
+          <div class="project-image relative h-48 overflow-hidden">
+            <img src="assets/rdv/cover.png" alt="Gestion de rendez-vous médical — aperçu"
+                 class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"
+                 loading="lazy" width="640" height="240">
+            <span class="absolute top-3 left-3 z-10 text-[11px] px-3 py-1 rounded-full bg-cream/90 text-ink font-bold">Terminé</span>
+          </div>
+          <div class="p-5 space-y-4">
+            <div>
+              <p class="text-xs font-bold text-emerald-700 dark:text-emerald-300 uppercase tracking-[.18em]">Santé</p>
+              <h3 class="mt-1 font-extrabold text-xl">Rendez-vous médical</h3>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-400">
+              Prise de rendez-vous, gestion des créneaux, rappels et vues admin/médecin/patient.
+            </p>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="chip px-2 py-1 rounded-full">PHP</span>
+              <span class="chip px-2 py-1 rounded-full">MySQL</span>
+              <span class="chip px-2 py-1 rounded-full">RDV</span>
+              <span class="chip px-2 py-1 rounded-full">Notifications</span>
+            </div>
+            <a href="projet.html?slug=rdv-medical" class="inline-flex items-center text-moss dark:text-emerald-300 font-semibold hover:underline">
+              Voir le détail →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ÉTUDES DE CAS -->
+    <section id="etudes-de-cas" class="max-w-6xl mx-auto px-4 py-16">
+      <div class="mb-9">
+        <p class="section-label text-moss dark:text-emerald-300">Méthode</p>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Études de cas détaillées</h2>
+        <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-400">
+          Une vue plus structurée sur les objectifs, la stack et les résultats de chaque projet.
+        </p>
+      </div>
+
+      <div class="space-y-6">
+        <!-- SecureAccess -->
+        <article id="secureaccess" class="grid md:grid-cols-5 gap-6 natural-card rounded-[1.5rem] p-5 sm:p-6">
+          <div class="md:col-span-3">
+            <span class="section-label text-clay dark:text-amber-300">Case study 01</span>
+            <h3 class="mt-2 text-2xl font-extrabold">SecureAccess — PAM</h3>
+            <ul class="list-disc pl-5 mt-4 text-sm space-y-2 text-slate-700 dark:text-slate-300">
+              <li>Objectif : centraliser rôles, sessions, journaux et alertes.</li>
+              <li>Stack : Laravel 12, MySQL, Tailwind, auth + middleware.</li>
+              <li>Résultats : dashboards par rôle, journalisation, alertes WIP.</li>
+            </ul>
+          </div>
+
+          <aside class="md:col-span-2 rounded-2xl bg-white/55 dark:bg-white/5 p-5 border border-slate-900/10 dark:border-white/10">
+            <h4 class="font-bold">Rôles & fonctionnalités</h4>
+            <ul class="mt-3 text-sm space-y-2 text-slate-600 dark:text-slate-400">
+              <li>Admin : gestion utilisateurs/accès</li>
+              <li>Agent : demandes d’accès</li>
+              <li>Approbateur : validation/rejet</li>
+              <li>Alertes : pop-up + badge nav</li>
+            </ul>
+            <a href="etude.html?slug=secureaccess" class="inline-flex mt-5 text-moss dark:text-emerald-300 font-semibold hover:underline">Lire l’étude →</a>
+          </aside>
+        </article>
+
+        <!-- Task Management -->
+        <article id="task-manager" class="grid md:grid-cols-5 gap-6 natural-card rounded-[1.5rem] p-5 sm:p-6">
+          <div class="md:col-span-3">
+            <span class="section-label text-clay dark:text-amber-300">Case study 02</span>
+            <h3 class="mt-2 text-2xl font-extrabold">Task Management</h3>
+            <ul class="list-disc pl-5 mt-4 text-sm space-y-2 text-slate-700 dark:text-slate-300">
+              <li>Objectif : créer, attribuer et suivre les tâches avec priorités.</li>
+              <li>Stack : PHP, MySQL, Tailwind, authentification avec rôles.</li>
+              <li>Résultats : visibilité sur l’avancement et filtres rapides.</li>
+            </ul>
+          </div>
+
+          <aside class="md:col-span-2 rounded-2xl bg-white/55 dark:bg-white/5 p-5 border border-slate-900/10 dark:border-white/10">
+            <h4 class="font-bold">Modules clés</h4>
+            <ul class="mt-3 text-sm space-y-2 text-slate-600 dark:text-slate-400">
+              <li>Workflow : Nouveau → En cours → Revue → Terminé</li>
+              <li>Progression par membre</li>
+              <li>Filtres et recherche avancée</li>
+            </ul>
+            <a href="projet.html?slug=task-manager" class="inline-flex mt-5 text-moss dark:text-emerald-300 font-semibold hover:underline">Voir le détail →</a>
+          </aside>
+        </article>
+
+        <!-- RDV -->
+        <article id="rdv-medical" class="grid md:grid-cols-5 gap-6 natural-card rounded-[1.5rem] p-5 sm:p-6">
+          <div class="md:col-span-3">
+            <span class="section-label text-clay dark:text-amber-300">Case study 03</span>
+            <h3 class="mt-2 text-2xl font-extrabold">Gestion de rendez-vous médical</h3>
+            <ul class="list-disc pl-5 mt-4 text-sm space-y-2 text-slate-700 dark:text-slate-300">
+              <li>Objectif : gérer les créneaux, rappels et rendez-vous.</li>
+              <li>Stack : PHP, MySQL, notifications, vues multi-rôles.</li>
+              <li>Résultats : gain de temps et planning plus lisible.</li>
+            </ul>
+          </div>
+
+          <aside class="md:col-span-2 rounded-2xl bg-white/55 dark:bg-white/5 p-5 border border-slate-900/10 dark:border-white/10">
+            <h4 class="font-bold">Fonctionnalités</h4>
+            <ul class="mt-3 text-sm space-y-2 text-slate-600 dark:text-slate-400">
+              <li>Admin / Médecin / Patient</li>
+              <li>Créneaux, annulations, rappels</li>
+              <li>Tableau de bord + statistiques</li>
+            </ul>
+            <a href="projet.html?slug=rdv-medical" class="inline-flex mt-5 text-moss dark:text-emerald-300 font-semibold hover:underline">Voir le détail →</a>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section id="competences" class="max-w-6xl mx-auto px-4 py-16">
+      <div class="natural-card rounded-[1.75rem] p-6 sm:p-8">
+        <div class="grid lg:grid-cols-[.8fr_1.2fr] gap-8 items-start">
+          <div>
+            <p class="section-label text-moss dark:text-emerald-300">Stack & savoir-faire</p>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Compétences</h2>
+            <p class="mt-3 text-slate-600 dark:text-slate-400">
+              Des bases solides en développement, bases de données, sécurité et modélisation.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-2 text-sm">
+            <span class="chip px-4 py-2 rounded-full">Laravel</span>
+            <span class="chip px-4 py-2 rounded-full">PHP</span>
+            <span class="chip px-4 py-2 rounded-full">MySQL</span>
+            <span class="chip px-4 py-2 rounded-full">Tailwind</span>
+            <span class="chip px-4 py-2 rounded-full">Sécurité (PAM)</span>
+            <span class="chip px-4 py-2 rounded-full">C#/.NET</span>
+            <span class="chip px-4 py-2 rounded-full">UML</span>
+            <span class="chip px-4 py-2 rounded-full">Git/GitHub</span>
+            <span class="chip px-4 py-2 rounded-full">SQL Server</span>
+            <span class="chip px-4 py-2 rounded-full">Architecture applicative</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTICLES -->
+    <section id="articles" class="max-w-6xl mx-auto px-4 py-16">
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+        <div>
+          <p class="section-label text-clay dark:text-amber-300">Notes techniques</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Articles récents</h2>
+        </div>
+        <a href="articles.html" class="text-sm font-semibold text-moss dark:text-emerald-300 hover:underline">Tous les articles →</a>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 mt-8">
+        <article class="natural-card rounded-[1.5rem] p-6">
+          <p class="text-xs font-bold uppercase tracking-[.18em] text-moss dark:text-emerald-300">Laravel</p>
+          <h3 class="mt-2 font-extrabold text-xl">Moindre privilège dans Laravel</h3>
+          <p class="text-sm mt-2 text-slate-600 dark:text-slate-400">
+            Middleware, rôles et permissions pour réduire les accès inutiles.
+          </p>
+          <a class="inline-flex mt-4 text-moss dark:text-emerald-300 font-semibold hover:underline" href="article.html?slug=moindre-privilege-laravel">Lire →</a>
+        </article>
+
+        <article class="natural-card rounded-[1.5rem] p-6">
+          <p class="text-xs font-bold uppercase tracking-[.18em] text-moss dark:text-emerald-300">Sécurité</p>
+          <h3 class="mt-2 font-extrabold text-xl">Audit Log des actions sensibles</h3>
+          <p class="text-sm mt-2 text-slate-600 dark:text-slate-400">
+            Schéma, traçabilité, conservation et performances.
+          </p>
+          <a class="inline-flex mt-4 text-moss dark:text-emerald-300 font-semibold hover:underline" href="article.html?slug=audit-log-actions-sensibles">Lire →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-6xl mx-auto px-4 py-16">
+      <div class="grid md:grid-cols-[.9fr_1.1fr] gap-8 items-start">
+        <div class="natural-card rounded-[1.75rem] p-6 sm:p-8">
+          <p class="section-label text-moss dark:text-emerald-300">Contact</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold">On construit quelque chose ?</h2>
+          <p class="mt-3 text-slate-600 dark:text-slate-400">
+            Disponible pour des opportunités, missions ou collaborations autour du développement web et de la sécurité.
+          </p>
+
+          <ul class="mt-6 list-none p-0 m-0 space-y-3">
+            <li class="flex items-center gap-3">
+              <span class="inline-flex w-9 h-9 rounded-full bg-moss text-white text-xs font-bold items-center justify-center select-none">@</span>
+              <a class="hover:underline" href="mailto:mwilambweesther532@gmail.com">mwilambweesther532@gmail.com</a>
+            </li>
+            <li class="flex items-center gap-3">
+  <span class="inline-flex w-9 h-9 rounded-full bg-sky-600 text-white text-xs font-bold items-center justify-center select-none">in</span>
+  <a class="hover:underline" href="https://www.linkedin.com/in/esther-mwilambwe-aa275a234?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</li>
+            <li class="flex items-center gap-3">
+              <span class="inline-flex w-9 h-9 rounded-full bg-ink text-white text-xs font-bold items-center justify-center select-none">&lt;/&gt;</span>
+              <a class="hover:underline" href="https://github.com/Nyota14" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="natural-card rounded-[1.75rem] p-6 sm:p-8">
+          <label class="block text-sm font-semibold">Nom
+            <input type="text" name="nom" placeholder="Votre nom" autocomplete="name"
+                   class="mt-2 w-full rounded-2xl border border-slate-900/10 dark:border-white/10 bg-white/70 dark:bg-white/5 px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40"
+                   required>
+          </label>
+
+          <label class="block text-sm font-semibold mt-5">Email
+            <input type="email" name="email" placeholder="vous@exemple.com" autocomplete="email"
+                   class="mt-2 w-full rounded-2xl border border-slate-900/10 dark:border-white/10 bg-white/70 dark:bg-white/5 px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40"
+                   required>
+          </label>
+
+          <label class="block text-sm font-semibold mt-5">Message
+            <textarea name="message" rows="5" placeholder="Votre message"
+                      class="mt-2 w-full rounded-2xl border border-slate-900/10 dark:border-white/10 bg-white/70 dark:bg-white/5 px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40"
+                      required></textarea>
+          </label>
+
+          <button type="submit" class="mt-5 inline-flex items-center rounded-full px-5 py-3 bg-moss text-white hover:bg-mossDark transition font-semibold shadow-soft">
+            Envoyer
+          </button>
+
+          <p id="formHint" class="mt-3 text-sm text-slate-500 dark:text-slate-400">
+            Le message ouvrira votre application email avec les informations déjà préparées.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer chargé depuis components/footer.html -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/includes.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

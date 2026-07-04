@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Contact — MWILAMBWE NYOTA Esther</title>
+  <meta name="description" content="Contactez MWILAMBWE NYOTA Esther pour un projet web, Laravel/PHP, sécurité PAM, application métier, gestion de stock ou rendez-vous médical.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
+
+  <meta name="theme-color" content="#f7f1e8">
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Pré-thème -->
+  <script>
+    (function () {
+      const stored = localStorage.getItem('theme');
+      if (stored === 'dark') document.documentElement.classList.add('dark');
+      else document.documentElement.classList.remove('dark');
+    })();
+  </script>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'Avenir', 'Segoe UI', 'Roboto', 'Ubuntu', 'Cantarell', 'Noto Sans', 'Helvetica Neue', 'Arial', 'sans-serif']
+          },
+          colors: {
+            paper: '#f7f1e8',
+            cream: '#fffaf2',
+            ink: '#172033',
+            moss: '#3f6f5f',
+            mossDark: '#24483e',
+            clay: '#b66a45',
+            sand: '#e9dcc9',
+            night: '#0b1120'
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(23, 32, 51, 0.10)',
+            glow: '0 24px 70px rgba(79, 70, 229, 0.18)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS global -->
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <style>
+    .form-input {
+      border: 1px solid rgba(23, 32, 51, .10);
+      background: rgba(255, 255, 255, .70);
+    }
+
+    .dark .form-input {
+      border-color: rgba(255, 255, 255, .10);
+      background: rgba(255, 255, 255, .05);
+    }
+
+    .contact-icon {
+      display: inline-flex;
+      width: 2.4rem;
+      height: 2.4rem;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      font-size: .8rem;
+      font-weight: 800;
+      color: white;
+      flex-shrink: 0;
+    }
+  </style>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact — MWILAMBWE NYOTA Esther">
+  <meta property="og:description" content="Me contacter pour un projet Laravel/PHP, sécurité PAM, application web ou application métier.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="favicon.svg">
+  <meta property="og:locale" content="fr_FR">
+</head>
+
+<body class="font-sans bg-paper text-ink dark:bg-night dark:text-slate-100 antialiased paper-texture">
+  <a href="#contenu" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-slate-900 focus:px-3 focus:py-1 rounded">
+    Aller au contenu
+  </a>
+
+  <!-- Header séparé -->
+  <div id="site-header"></div>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="soft-blob -top-20 -left-24 w-80 h-80 bg-amber-200/70 dark:bg-indigo-700/30"></div>
+    <div class="soft-blob top-28 right-[-7rem] w-96 h-96 bg-emerald-200/60 dark:bg-emerald-600/20"></div>
+
+    <div class="max-w-6xl mx-auto px-4 py-16 sm:py-20">
+      <div class="grid md:grid-cols-[1fr_.8fr] gap-8 items-end">
+        <div>
+          <p class="section-label text-moss dark:text-emerald-300">Contact</p>
+
+          <h1 class="mt-3 text-4xl sm:text-5xl font-extrabold tracking-tight">
+            Me contacter
+          </h1>
+
+          <p class="mt-4 max-w-2xl text-slate-700 dark:text-slate-300 leading-relaxed">
+            Parlons de votre besoin : développement web, Laravel/PHP, sécurité PAM,
+            application métier, gestion de stock ou rendez-vous médical.
+          </p>
+        </div>
+
+        <div class="natural-card rounded-[1.75rem] p-5">
+          <p class="text-sm text-slate-600 dark:text-slate-400">
+            Pour une réponse rapide, décrivez votre objectif, le type de projet, le délai souhaité
+            et votre budget indicatif si vous en avez un.
+          </p>
+
+          <a href="index.html" class="inline-flex mt-4 text-moss dark:text-emerald-300 font-semibold hover:underline">
+            ← Retour à l’accueil
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="contenu" class="max-w-6xl mx-auto px-4 pb-16">
+    <!-- INFOS RAPIDES -->
+    <section class="grid md:grid-cols-3 gap-6">
+      <article class="natural-card rounded-[1.75rem] p-6">
+        <div class="flex items-start gap-4">
+          <span class="contact-icon bg-moss">@</span>
+
+          <div>
+            <h2 class="font-extrabold">Email</h2>
+            <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+              <a class="hover:underline" href="mailto:mwilambweesther532@gmail.com">
+                mwilambweesther532@gmail.com
+              </a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="natural-card rounded-[1.75rem] p-6">
+        <div class="flex items-start gap-4">
+          <span class="contact-icon bg-sky-600">in</span>
+
+          <div>
+            <h2 class="font-extrabold">LinkedIn</h2>
+            <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+              <a class="hover:underline" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/esther-mwilambwe-aa275a234?utm_source=share_via&utm_content=profile&utm_medium=member_ios">
+                esther-mwilambwe
+              </a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="natural-card rounded-[1.75rem] p-6">
+        <div class="flex items-start gap-4">
+          <span class="contact-icon bg-ink dark:bg-slate-700">&lt;/&gt;</span>
+
+          <div>
+            <h2 class="font-extrabold">GitHub</h2>
+            <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+              <a class="hover:underline" target="_blank" rel="noopener noreferrer" href="https://github.com/Nyota14">
+                github.com/Nyota14
+              </a>
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- FORMULAIRE -->
+    <section class="mt-8 grid lg:grid-cols-3 gap-8 items-start">
+      <form id="contactForm" class="lg:col-span-2 natural-card rounded-[1.75rem] p-6 sm:p-8 space-y-5" autocomplete="on" novalidate>
+        <!-- Honeypot anti-spam -->
+        <div class="hidden">
+          <label>Ne pas remplir :
+            <input type="text" name="website" autocomplete="off">
+          </label>
+        </div>
+
+        <input type="hidden" id="ts" name="ts" value="">
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <label class="block text-sm font-semibold">
+            Nom complet *
+            <input type="text" name="nom" id="nom" required minlength="2"
+                   class="form-input mt-2 w-full rounded-2xl px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40">
+            <small class="text-red-600 hidden mt-1" data-err="nom">Veuillez renseigner votre nom.</small>
+          </label>
+
+          <label class="block text-sm font-semibold">
+            Email *
+            <input type="email" name="email" id="email" required inputmode="email"
+                   class="form-input mt-2 w-full rounded-2xl px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40">
+            <small class="text-red-600 hidden mt-1" data-err="email">Adresse email invalide.</small>
+          </label>
+        </div>
+
+        <label class="block text-sm font-semibold">
+          Sujet *
+          <input type="text" name="sujet" id="sujet" required minlength="5"
+                 class="form-input mt-2 w-full rounded-2xl px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40">
+          <small class="text-red-600 hidden mt-1" data-err="sujet">Sujet trop court.</small>
+        </label>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <fieldset class="text-sm">
+            <legend class="font-extrabold">Type de projet</legend>
+
+            <div class="mt-3 grid grid-cols-1 gap-2 text-slate-700 dark:text-slate-300">
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" name="type_projet" value="Laravel/PHP" class="rounded border-slate-300">
+                Laravel/PHP
+              </label>
+
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" name="type_projet" value="Sécurité/PAM" class="rounded border-slate-300">
+                Sécurité/PAM
+              </label>
+
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" name="type_projet" value="Application métier" class="rounded border-slate-300">
+                Application métier
+              </label>
+
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" name="type_projet" value="Gestion de stock" class="rounded border-slate-300">
+                Gestion de stock
+              </label>
+
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" name="type_projet" value="Rendez-vous médical" class="rounded border-slate-300">
+                Rendez-vous médical
+              </label>
+
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" name="type_projet" value="Autre" class="rounded border-slate-300">
+                Autre
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="grid gap-4">
+            <label class="block text-sm font-semibold">
+              Budget indicatif
+              <select name="budget" class="form-input mt-2 w-full rounded-2xl px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40">
+                <option value="">À discuter</option>
+                <option>&lt; 200 $</option>
+                <option>200–500 $</option>
+                <option>500–1 000 $</option>
+                <option>1 000–3 000 $</option>
+                <option>&gt; 3 000 $</option>
+              </select>
+            </label>
+
+            <label class="block text-sm font-semibold">
+              Délai souhaité
+              <select name="delai" class="form-input mt-2 w-full rounded-2xl px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40">
+                <option value="">Flexible</option>
+                <option>Urgent (&lt; 2 semaines)</option>
+                <option>1 mois</option>
+                <option>2–3 mois</option>
+                <option>+ 3 mois</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <label class="block text-sm font-semibold">
+          Message *
+          <textarea name="message" id="message" rows="7" required minlength="20" maxlength="2000"
+                    class="form-input mt-2 w-full rounded-2xl px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40"
+                    placeholder="Décrivez brièvement votre besoin, le contexte et votre objectif."></textarea>
+
+          <div class="flex items-center justify-between gap-3 mt-1">
+            <small class="text-red-600 hidden" data-err="message">Message trop court, minimum 20 caractères.</small>
+            <small id="messageCount" class="text-slate-500 dark:text-slate-400 ml-auto">0/2000</small>
+          </div>
+        </label>
+
+        <label class="inline-flex items-start gap-2 text-sm">
+          <input type="checkbox" id="consent" class="mt-1 rounded border-slate-300">
+          <span>J’accepte que mes informations soient utilisées uniquement pour me répondre.</span>
+        </label>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <button type="submit" class="inline-flex items-center rounded-full px-5 py-3 bg-moss text-white hover:bg-mossDark transition font-semibold shadow-soft">
+            Envoyer
+          </button>
+
+          <button type="button" id="resetBtn" class="inline-flex items-center rounded-full px-5 py-3 border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 hover:bg-white dark:hover:bg-white/10 font-semibold">
+            Réinitialiser
+          </button>
+        </div>
+
+        <p class="text-xs text-slate-500 dark:text-slate-400 pt-1">
+          * Champs obligatoires. Le message ouvrira votre application email avec les informations déjà préparées.
+        </p>
+      </form>
+
+      <!-- Encadré d'aide -->
+      <aside class="natural-card rounded-[1.75rem] p-6 space-y-5">
+        <div>
+          <p class="section-label text-moss dark:text-emerald-300">Conseil</p>
+          <h2 class="mt-2 text-xl font-extrabold">Pour une réponse rapide</h2>
+        </div>
+
+        <ul class="list-disc pl-5 text-sm space-y-2 text-slate-700 dark:text-slate-300">
+          <li>Objectif du projet et livrables attendus.</li>
+          <li>Stack souhaitée : Laravel, PHP, MySQL, Tailwind, etc.</li>
+          <li>Délai et budget indicatif.</li>
+          <li>Références ou maquettes si disponibles.</li>
+        </ul>
+
+        <hr class="border-slate-900/10 dark:border-white/10">
+
+        <div>
+          <h3 class="font-extrabold">Autres canaux</h3>
+
+          <ul class="mt-3 text-sm space-y-3">
+            <li class="flex items-center gap-3">
+              <span class="contact-icon bg-sky-600">in</span>
+              <a class="hover:underline" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/esther-mwilambwe-aa275a234?utm_source=share_via&utm_content=profile&utm_medium=member_ios">
+                LinkedIn
+              </a>
+            </li>
+
+            <li class="flex items-center gap-3">
+              <span class="contact-icon bg-ink dark:bg-slate-700">&lt;/&gt;</span>
+              <a class="hover:underline" target="_blank" rel="noopener noreferrer" href="https://github.com/Nyota14">
+                GitHub
+              </a>
+            </li>
+
+            <li class="flex items-center gap-3">
+              <span class="contact-icon bg-moss">@</span>
+              <a class="hover:underline" href="mailto:mwilambweesther532@gmail.com">
+                Email
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Footer séparé -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts globaux -->
+  <script src="assets/js/includes.js"></script>
+  <script src="assets/js/site.js"></script>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    const message = document.getElementById('message');
+    const messageCount = document.getElementById('messageCount');
+    const ts = document.getElementById('ts');
+
+    if (ts) {
+      ts.value = Date.now().toString();
+    }
+
+    message?.addEventListener('input', () => {
+      messageCount.textContent = `${message.value.length}/2000`;
+    });
+
+    function showErr(id, show) {
+      const el = document.querySelector(`[data-err="${id}"]`);
+      if (!el) return;
+      el.classList.toggle('hidden', !show);
+    }
+
+    function validEmail(value) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+    }
+
+    document.getElementById('resetBtn')?.addEventListener('click', () => {
+      form.reset();
+      messageCount.textContent = '0/2000';
+      ['nom', 'email', 'sujet', 'message'].forEach((id) => showErr(id, false));
+
+      if (ts) {
+        ts.value = Date.now().toString();
+      }
+    });
+
+    form?.addEventListener('submit', (event) => {
+      event.preventDefault();
+
+      const honeypot = form.querySelector('input[name="website"]');
+      const tooFast = Date.now() - Number(ts.value) < 1500;
+
+      if (honeypot?.value) return;
+
+      if (tooFast) {
+        alert('Veuillez patienter une seconde puis réessayer.');
+        return;
+      }
+
+      const nom = document.getElementById('nom');
+      const email = document.getElementById('email');
+      const sujet = document.getElementById('sujet');
+      const consent = document.getElementById('consent');
+
+      let ok = true;
+
+      if (!nom.value.trim() || nom.value.trim().length < 2) {
+        showErr('nom', true);
+        ok = false;
+      } else {
+        showErr('nom', false);
+      }
+
+      if (!validEmail(email.value.trim())) {
+        showErr('email', true);
+        ok = false;
+      } else {
+        showErr('email', false);
+      }
+
+      if (!sujet.value.trim() || sujet.value.trim().length < 5) {
+        showErr('sujet', true);
+        ok = false;
+      } else {
+        showErr('sujet', false);
+      }
+
+      if (!message.value.trim() || message.value.trim().length < 20) {
+        showErr('message', true);
+        ok = false;
+      } else {
+        showErr('message', false);
+      }
+
+      if (!consent.checked) {
+        alert('Veuillez cocher la case de consentement.');
+        return;
+      }
+
+      if (!ok) return;
+
+      const selectedTypes = [...form.querySelectorAll('input[name="type_projet"]:checked')]
+        .map((input) => input.value)
+        .join(', ') || 'Non précisé';
+
+      const budget = form.querySelector('select[name="budget"]').value || 'À discuter';
+      const delai = form.querySelector('select[name="delai"]').value || 'Flexible';
+
+      const body = encodeURIComponent(
+        `Nom : ${nom.value.trim()}
+Email : ${email.value.trim()}
+Sujet : ${sujet.value.trim()}
+
+Type de projet : ${selectedTypes}
+Budget indicatif : ${budget}
+Délai souhaité : ${delai}
+
+Message :
+${message.value.trim()}`
+      );
+
+      const subject = encodeURIComponent(`Contact portfolio — ${sujet.value.trim()}`);
+
+      window.location.href = `mailto:mwilambweesther532@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>

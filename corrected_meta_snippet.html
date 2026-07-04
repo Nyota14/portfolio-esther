@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <!-- Notch-ready + safe areas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Étude de cas — MWILAMBWE NYOTA Esther</title>
+  <meta name="description" content="Étude de cas détaillée : contexte, objectifs, approche, architecture, résultats et leçons.">
+
+  <!-- Couleur de barre (navigateurs compatibles) -->
+  <meta name="theme-color" content="#f8fafc">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <style>html{color-scheme: light dark;}</style>
+
+  <!-- iOS / PWA -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <!-- Windows tuile (ancien Edge/Windows) -->
+  <meta name="msapplication-TileColor" content="#0f172a">
+
+  <!-- Manifeste PWA -->
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Apple touch icon -->
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Tailwind + typography plugin -->
+  <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter','system-ui','Avenir','Segoe UI','Roboto','Ubuntu','Cantarell','Noto Sans','Helvetica Neue','Arial','sans-serif'] }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :focus-visible { outline: 2px dashed currentColor; outline-offset: 3px; }
+    :root { --safe-top: env(safe-area-inset-top); --safe-bottom: env(safe-area-inset-bottom); }
+    .safe-top { padding-top: max(.5rem, var(--safe-top)); }
+    .safe-bottom { padding-bottom: max(1rem, var(--safe-bottom)); }
+    .kpi { display: grid; place-items: center; }
+    .badge { border: 1px solid; padding: .125rem .5rem; border-radius: 9999px; font-size: .75rem; }
+    .thumb { aspect-ratio: 16/10; object-fit: cover; }
+    dialog::backdrop { background: rgba(0,0,0,.6); }
+  </style>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Étude de cas — MWILAMBWE NYOTA Esther">
+  <meta property="og:description" content="Étude de cas : objectifs, approche, résultats.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="favicon.svg">
+  <meta property="og:locale" content="fr_FR">
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased font-sans">
+  <a href="#contenu" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:bg-white focus:text-slate-900 focus:px-3 focus:py-1 rounded">Aller au contenu</a>
+
+  <!-- HEADER ... -->
+
+  <script>
+    // --- Thème (même logique que l’index)
+    const html = document.documentElement;
+
+    const stored = localStorage.getItem('theme');
+    if (stored) {
+      html.classList.toggle('dark', stored === 'dark');
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      html.classList.add('dark');
+    }
+
+    // Function to update the theme-color meta tag dynamically
+    function applyThemeColor() {
+      let m = document.getElementById('theme-color-override');
+      if (!m) {
+        m = document.createElement('meta');
+        m.id = 'theme-color-override';
+        m.name = 'theme-color';
+        document.head.appendChild(m);
+      }
+      m.setAttribute('content', html.classList.contains('dark') ? '#0f172a' : '#f8fafc');
+    }
+    applyThemeColor();
+
+    document.getElementById('themeBtn')?.addEventListener('click', () => {
+      const isDark = html.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      applyThemeColor();
+    });
+
+    // Menu mobile toggle
+    const navBtn = document.getElementById('navBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    navBtn?.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+    mobileNav?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileNav.classList.add('hidden')));
+
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Copy link button
+    document.getElementById('copyLink')?.addEventListener('click', () => {
+      navigator.clipboard.writeText(location.href).then(() => {
+        const b = document.getElementById('copyLink');
+        b.textContent = 'Lien copié ✓';
+        setTimeout(() => b.textContent = 'Copier le lien', 1500);
+      });
+    });
+  </script>
+</body>
+</html>

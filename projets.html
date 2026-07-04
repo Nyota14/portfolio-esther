@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Projets — MWILAMBWE NYOTA Esther</title>
+  <meta name="description" content="Projets de MWILAMBWE NYOTA Esther : SecureAccess, Task Management, gestion de stock et gestion de rendez-vous médical.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
+
+  <meta name="theme-color" content="#f7f1e8">
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Pré-thème -->
+  <script>
+    (function () {
+      const stored = localStorage.getItem('theme');
+      if (stored === 'dark') document.documentElement.classList.add('dark');
+      else document.documentElement.classList.remove('dark');
+    })();
+  </script>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'Avenir', 'Segoe UI', 'Roboto', 'Ubuntu', 'Cantarell', 'Noto Sans', 'Helvetica Neue', 'Arial', 'sans-serif']
+          },
+          colors: {
+            paper: '#f7f1e8',
+            cream: '#fffaf2',
+            ink: '#172033',
+            moss: '#3f6f5f',
+            mossDark: '#24483e',
+            clay: '#b66a45',
+            sand: '#e9dcc9',
+            night: '#0b1120'
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(23, 32, 51, 0.10)',
+            glow: '0 24px 70px rgba(79, 70, 229, 0.18)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS global -->
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <style>
+    .filter-input {
+      border: 1px solid rgba(23, 32, 51, .10);
+      background: rgba(255, 255, 255, .70);
+    }
+
+    .dark .filter-input {
+      border-color: rgba(255, 255, 255, .10);
+      background: rgba(255, 255, 255, .05);
+    }
+
+    .project-cover {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-cover::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,.42), rgba(0,0,0,.08), transparent);
+      pointer-events: none;
+    }
+  </style>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Projets — MWILAMBWE NYOTA Esther">
+  <meta property="og:description" content="SecureAccess, Task Management, Gestion de stock et Rendez-vous médical.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="favicon.svg">
+  <meta property="og:locale" content="fr_FR">
+</head>
+
+<body class="font-sans bg-paper text-ink dark:bg-night dark:text-slate-100 antialiased paper-texture">
+  <a href="#contenu" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-slate-900 focus:px-3 focus:py-1 rounded">
+    Aller au contenu
+  </a>
+
+  <!-- Header séparé -->
+  <div id="site-header"></div>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="soft-blob -top-20 -left-24 w-80 h-80 bg-amber-200/70 dark:bg-indigo-700/30"></div>
+    <div class="soft-blob top-28 right-[-7rem] w-96 h-96 bg-emerald-200/60 dark:bg-emerald-600/20"></div>
+
+    <div class="max-w-6xl mx-auto px-4 py-16 sm:py-20">
+      <div class="grid md:grid-cols-[1fr_.8fr] gap-8 items-end">
+        <div>
+          <p class="section-label text-moss dark:text-emerald-300">Réalisations</p>
+          <h1 class="mt-3 text-4xl sm:text-5xl font-extrabold tracking-tight">
+            Mes projets
+          </h1>
+          <p class="mt-4 max-w-2xl text-slate-700 dark:text-slate-300 leading-relaxed">
+            Une sélection de projets réellement présents dans mon portfolio : développement web, sécurité,
+            gestion de tâches, stock et rendez-vous médical.
+          </p>
+        </div>
+
+        <div class="natural-card rounded-[1.75rem] p-5">
+          <p class="text-sm text-slate-600 dark:text-slate-400">
+            Les images utilisées ici sont les vraies images de mes projets, placées dans le dossier <strong>assets</strong>.
+          </p>
+          <a href="index.html" class="inline-flex mt-4 text-moss dark:text-emerald-300 font-semibold hover:underline">
+            ← Retour à l’accueil
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="contenu" class="max-w-6xl mx-auto px-4 pb-16">
+    <!-- FILTRES -->
+    <section aria-label="Outils de recherche et filtres" class="natural-card rounded-[1.75rem] p-5 sm:p-6">
+      <div class="grid md:grid-cols-4 gap-4 items-end">
+        <label class="block text-sm md:col-span-2">
+          <span class="font-bold">Recherche</span>
+          <input id="q" type="search" placeholder="Titre, stack, tags, description…"
+                 class="filter-input mt-2 w-full rounded-2xl px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40">
+        </label>
+
+        <label class="block text-sm">
+          <span class="font-bold">Catégorie</span>
+          <select id="cat" class="filter-input mt-2 w-full rounded-2xl px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40">
+            <option value="">Toutes</option>
+            <option>Web</option>
+            <option>Sécurité</option>
+            <option>SaaS</option>
+            <option>Santé</option>
+            <option>Desktop</option>
+          </select>
+        </label>
+
+        <label class="block text-sm">
+          <span class="font-bold">Trier par</span>
+          <select id="sort" class="filter-input mt-2 w-full rounded-2xl px-4 py-3 outline-none focus:ring-2 focus:ring-moss/40">
+            <option value="new">Plus récents</option>
+            <option value="old">Plus anciens</option>
+            <option value="az">A → Z</option>
+            <option value="za">Z → A</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="mt-4 flex flex-wrap gap-2 text-xs">
+        <button id="clear" class="px-4 py-2 rounded-full border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 hover:bg-white dark:hover:bg-white/10 font-semibold">
+          Réinitialiser
+        </button>
+
+        <span id="count" class="px-4 py-2 rounded-full border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5">
+          0 projet(s)
+        </span>
+      </div>
+    </section>
+
+    <!-- TAGS RAPIDES -->
+    <section class="mt-5 text-sm">
+      <div class="flex flex-wrap gap-2">
+        <button class="tagchip chip px-3 py-1 rounded-full" data-tag="Laravel">#Laravel</button>
+        <button class="tagchip chip px-3 py-1 rounded-full" data-tag="PAM">#PAM</button>
+        <button class="tagchip chip px-3 py-1 rounded-full" data-tag="MySQL">#MySQL</button>
+        <button class="tagchip chip px-3 py-1 rounded-full" data-tag="PHP">#PHP</button>
+        <button class="tagchip chip px-3 py-1 rounded-full" data-tag="C#">#C#</button>
+        <button class="tagchip chip px-3 py-1 rounded-full" data-tag="RDV">#RDV</button>
+        <button class="tagchip chip px-3 py-1 rounded-full" data-tag="Tailwind">#Tailwind</button>
+      </div>
+    </section>
+
+    <!-- GRID -->
+    <section id="grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></section>
+  </main>
+
+  <!-- Footer séparé -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts globaux -->
+  <script src="assets/js/includes.js"></script>
+  <script src="assets/js/site.js"></script>
+
+  <script>
+    const projects = [
+      {
+        slug: 'secureaccess',
+        title: 'SecureAccess — Gestion des Accès Privilégiés',
+        date: '2025-05-20',
+        category: ['Web', 'Sécurité'],
+        stack: ['Laravel', 'MySQL', 'Tailwind', 'PAM'],
+        tags: ['PAM', 'Rôles', 'Logs', 'Alertes'],
+        image: 'assets/secureaccess/cover.png',
+        desc: 'Plateforme Laravel multi-rôles avec demandes d’accès, journaux et base d’alertes de sécurité.'
+      },
+      {
+        slug: 'task-manager',
+        title: 'Task Management — Gestion des tâches en équipe',
+        date: '2025-11-01',
+        category: ['Web', 'SaaS'],
+        stack: ['PHP', 'MySQL', 'Tailwind', 'Auth & Rôles'],
+        tags: ['Kanban', 'Progression', 'Filtres'],
+        image: 'assets/taskmanager/cover.png',
+        desc: 'Application de suivi des tâches avec rôles, statuts, priorités, progression et filtres.'
+      },
+      {
+        slug: 'rdv-medical',
+        title: 'Gestion de rendez-vous médical',
+        date: '2024-09-14',
+        category: ['Web', 'Santé'],
+        stack: ['PHP', 'MySQL', 'Notifications'],
+        tags: ['RDV', 'Créneaux', 'Rappels'],
+        image: 'assets/rdv/cover.png',
+        desc: 'Application de réservation médicale avec gestion des créneaux et vues Admin/Médecin/Patient.'
+      },
+      {
+        slug: 'stock',
+        title: 'Gestion de Stock (C# / SQL Server)',
+        date: '2024-06-01',
+        category: ['Desktop'],
+        stack: ['C#', '.NET', 'SQL Server', 'WinForms'],
+        tags: ['Inventaire', 'Rapports', 'Utilisateurs'],
+        image: 'assets/stock/cover.png',
+        desc: 'Application desktop pour suivre produits, entrées, sorties, utilisateurs et historiques.'
+      }
+    ];
+
+    const $ = (selector) => document.querySelector(selector);
+    const grid = $('#grid');
+    const q = $('#q');
+    const cat = $('#cat');
+    const sortSel = $('#sort');
+    const count = $('#count');
+
+    function normalize(text) {
+      return (text || '')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/\p{Diacritic}/gu, '');
+    }
+
+    function matches(project, text) {
+      const value = normalize(text);
+
+      return normalize(project.title).includes(value)
+        || normalize(project.desc).includes(value)
+        || project.stack.some((item) => normalize(item).includes(value))
+        || project.tags.some((item) => normalize(item).includes(value))
+        || project.category.some((item) => normalize(item).includes(value));
+    }
+
+    function applyFilters() {
+      let list = [...projects];
+
+      const term = q.value.trim();
+      if (term) list = list.filter((project) => matches(project, term));
+
+      const category = cat.value;
+      if (category) list = list.filter((project) => project.category.includes(category));
+
+      const mode = sortSel.value;
+
+      list.sort((a, b) => {
+        if (mode === 'new') return new Date(b.date) - new Date(a.date);
+        if (mode === 'old') return new Date(a.date) - new Date(b.date);
+        if (mode === 'az') return a.title.localeCompare(b.title, 'fr');
+        if (mode === 'za') return b.title.localeCompare(a.title, 'fr');
+        return 0;
+      });
+
+      render(list);
+    }
+
+    function render(list) {
+      count.textContent = `${list.length} projet(s)`;
+
+      if (!list.length) {
+        grid.innerHTML = `
+          <div class="sm:col-span-2 lg:col-span-3 natural-card rounded-[1.75rem] p-8 text-center">
+            <h2 class="text-xl font-extrabold">Aucun projet trouvé</h2>
+            <p class="mt-2 text-slate-600 dark:text-slate-400">Essayez un autre mot-clé ou réinitialisez les filtres.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = list.map((project) => `
+        <article class="group natural-card rounded-[1.75rem] overflow-hidden transition hover:-translate-y-1 hover:shadow-glow">
+          <a href="projet.html?slug=${encodeURIComponent(project.slug)}" class="project-cover block h-48 overflow-hidden">
+            <img src="${project.image}" alt="Image du projet — ${project.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" loading="lazy">
+          </a>
+
+          <div class="p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-[.18em] text-moss dark:text-emerald-300">
+                ${project.category.join(' / ')}
+              </span>
+              <time class="text-xs text-slate-500 dark:text-slate-400">
+                ${new Date(project.date).toLocaleDateString('fr-FR', { year: 'numeric', month: 'short' })}
+              </time>
+            </div>
+
+            <h2 class="font-extrabold text-xl leading-snug">
+              <a href="projet.html?slug=${encodeURIComponent(project.slug)}" class="hover:text-moss dark:hover:text-emerald-300 transition">
+                ${project.title}
+              </a>
+            </h2>
+
+            <p class="text-sm text-slate-600 dark:text-slate-400">
+              ${project.desc}
+            </p>
+
+            <div class="flex flex-wrap gap-2 text-xs">
+              ${project.stack.map((item) => `<span class="chip px-2 py-1 rounded-full">${item}</span>`).join('')}
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              ${project.tags.map((tag) => `
+                <button class="tag chip px-2 py-1 rounded-full text-xs hover:scale-[1.03] transition" data-tag="${tag}">
+                  #${tag}
+                </button>
+              `).join('')}
+            </div>
+
+            <a href="projet.html?slug=${encodeURIComponent(project.slug)}" class="inline-flex items-center text-moss dark:text-emerald-300 font-semibold hover:underline">
+              Voir le détail →
+            </a>
+          </div>
+        </article>
+      `).join('');
+
+      grid.querySelectorAll('.tag').forEach((button) => {
+        button.addEventListener('click', (event) => {
+          q.value = event.currentTarget.getAttribute('data-tag');
+          applyFilters();
+        });
+      });
+    }
+
+    document.querySelectorAll('.tagchip').forEach((chip) => {
+      chip.addEventListener('click', (event) => {
+        q.value = event.currentTarget.getAttribute('data-tag');
+        applyFilters();
+      });
+    });
+
+    q.addEventListener('input', applyFilters);
+    cat.addEventListener('change', applyFilters);
+    sortSel.addEventListener('change', applyFilters);
+
+    document.getElementById('clear').addEventListener('click', () => {
+      q.value = '';
+      cat.value = '';
+      sortSel.value = 'new';
+      applyFilters();
+    });
+
+    applyFilters();
+  </script>
+</body>
+</html>

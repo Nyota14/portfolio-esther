@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Étude de cas — MWILAMBWE NYOTA Esther</title>
+  <meta name="description" content="Étude de cas détaillée : contexte, objectifs, approche, architecture, résultats et leçons.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
+
+  <meta name="theme-color" content="#f7f1e8">
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Pré-thème -->
+  <script>
+    (function () {
+      const stored = localStorage.getItem('theme');
+      if (stored === 'dark') document.documentElement.classList.add('dark');
+      else document.documentElement.classList.remove('dark');
+    })();
+  </script>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'Avenir', 'Segoe UI', 'Roboto', 'Ubuntu', 'Cantarell', 'Noto Sans', 'Helvetica Neue', 'Arial', 'sans-serif']
+          },
+          colors: {
+            paper: '#f7f1e8',
+            cream: '#fffaf2',
+            ink: '#172033',
+            moss: '#3f6f5f',
+            mossDark: '#24483e',
+            clay: '#b66a45',
+            sand: '#e9dcc9',
+            night: '#0b1120'
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(23, 32, 51, 0.10)',
+            glow: '0 24px 70px rgba(79, 70, 229, 0.18)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS global -->
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <style>
+    .badge {
+      border: 1px solid rgba(23, 32, 51, .12);
+      background: rgba(255, 255, 255, .58);
+      padding: .35rem .7rem;
+      border-radius: 9999px;
+      font-size: .75rem;
+      font-weight: 700;
+    }
+
+    .dark .badge {
+      border-color: rgba(255, 255, 255, .12);
+      background: rgba(255, 255, 255, .06);
+    }
+
+    .case-body :is(h2, h3) {
+      scroll-margin-top: 6rem;
+    }
+
+    dialog::backdrop {
+      background: rgba(0, 0, 0, .68);
+    }
+  </style>
+
+  <meta property="og:title" content="Étude de cas — MWILAMBWE NYOTA Esther">
+  <meta property="og:description" content="Étude de cas : objectifs, approche, résultats.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="favicon.svg">
+  <meta property="og:locale" content="fr_FR">
+</head>
+
+<body class="font-sans bg-paper text-ink dark:bg-night dark:text-slate-100 antialiased paper-texture">
+  <a href="#contenu" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-slate-900 focus:px-3 focus:py-1 rounded">
+    Aller au contenu
+  </a>
+
+  <!-- Header séparé -->
+  <div id="site-header"></div>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="soft-blob -top-20 -left-24 w-80 h-80 bg-amber-200/70 dark:bg-indigo-700/30"></div>
+    <div class="soft-blob top-28 right-[-7rem] w-96 h-96 bg-emerald-200/60 dark:bg-emerald-600/20"></div>
+
+    <div class="max-w-6xl mx-auto px-4 py-14 sm:py-16">
+      <div class="max-w-4xl">
+        <p class="section-label text-moss dark:text-emerald-300">Étude de cas</p>
+
+        <div class="mt-4 flex flex-wrap items-center gap-2 text-xs">
+          <span id="status" class="badge">Statut</span>
+          <span id="date" class="badge">Date</span>
+          <span id="dur" class="badge">Durée</span>
+          <span id="roles" class="badge">Rôles</span>
+        </div>
+
+        <h1 id="title" class="mt-4 text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+          Titre de l’étude de cas
+        </h1>
+
+        <p id="summary" class="mt-4 max-w-3xl text-slate-700 dark:text-slate-300 leading-relaxed"></p>
+
+        <div class="mt-5 flex flex-wrap items-center gap-3 text-sm">
+          <a href="etudes-de-cas.html" class="text-moss dark:text-emerald-300 font-semibold hover:underline">
+            ← Toutes les études
+          </a>
+
+          <button id="copyLink" class="text-moss dark:text-emerald-300 font-semibold hover:underline">
+            Copier le lien
+          </button>
+
+          <a id="shareMail" href="#" class="text-moss dark:text-emerald-300 font-semibold hover:underline">
+            Partager par email
+          </a>
+
+          <button id="printBtn" class="text-moss dark:text-emerald-300 font-semibold hover:underline">
+            Imprimer
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="contenu" class="max-w-6xl mx-auto px-4 pb-16">
+    <div class="grid lg:grid-cols-4 gap-8">
+      <!-- SIDEBAR -->
+      <aside class="lg:col-span-1 space-y-4">
+        <section class="natural-card rounded-[1.5rem] p-5 text-sm">
+          <h2 class="font-extrabold">Faits clés</h2>
+
+          <dl class="mt-4 space-y-3">
+            <div class="flex justify-between gap-3">
+              <dt class="text-slate-500 dark:text-slate-400">Client</dt>
+              <dd id="client" class="text-right font-semibold"></dd>
+            </div>
+
+            <div class="flex justify-between gap-3">
+              <dt class="text-slate-500 dark:text-slate-400">Secteur</dt>
+              <dd id="sector" class="text-right font-semibold"></dd>
+            </div>
+
+            <div class="flex justify-between gap-3">
+              <dt class="text-slate-500 dark:text-slate-400">Stack</dt>
+              <dd id="stack" class="text-right font-semibold"></dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="grid grid-cols-3 gap-2">
+          <div class="natural-card rounded-2xl p-3 text-center">
+            <div id="kpi1" class="text-xl font-extrabold">KPI</div>
+            <p id="kpi1l" class="text-[11px] text-slate-500 dark:text-slate-400">Libellé</p>
+          </div>
+
+          <div class="natural-card rounded-2xl p-3 text-center">
+            <div id="kpi2" class="text-xl font-extrabold">KPI</div>
+            <p id="kpi2l" class="text-[11px] text-slate-500 dark:text-slate-400">Libellé</p>
+          </div>
+
+          <div class="natural-card rounded-2xl p-3 text-center">
+            <div id="kpi3" class="text-xl font-extrabold">KPI</div>
+            <p id="kpi3l" class="text-[11px] text-slate-500 dark:text-slate-400">Libellé</p>
+          </div>
+        </section>
+
+        <nav class="natural-card rounded-[1.5rem] p-5">
+          <h2 class="text-sm font-extrabold">Sommaire</h2>
+          <ol id="toc" class="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-400"></ol>
+        </nav>
+      </aside>
+
+      <!-- CONTENU -->
+      <article class="lg:col-span-3">
+        <figure class="natural-card rounded-[1.75rem] overflow-hidden">
+          <img id="coverImg" src="" alt="" class="w-full h-64 sm:h-80 object-cover">
+        </figure>
+
+        <section id="gallery" class="mt-6 grid sm:grid-cols-2 gap-4"></section>
+
+        <div id="content" class="case-body prose prose-slate dark:prose-invert max-w-none mt-8 natural-card rounded-[1.75rem] p-6 sm:p-8"></div>
+
+        <hr class="my-8 border-slate-900/10 dark:border-white/10">
+
+        <div class="flex flex-wrap items-center justify-between gap-3 text-sm">
+          <div id="prevnext"></div>
+
+          <a href="contact.html" class="inline-flex items-center rounded-full px-4 py-2 border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 hover:bg-white dark:hover:bg-white/10 font-semibold">
+            Discuter d’un projet →
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <dialog id="lightbox" class="p-0 rounded-2xl w-[min(92vw,1100px)] h-[min(85vh,800px)] bg-slate-950">
+    <button id="lbClose" class="absolute top-3 right-3 z-10 text-white text-xl px-3 py-1 rounded-full border border-white/30 bg-white/10">
+      ✕
+    </button>
+
+    <img id="lbImg" alt="" class="w-full h-full object-contain bg-black/40">
+  </dialog>
+
+  <!-- Footer séparé -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts globaux -->
+  <script src="assets/js/includes.js"></script>
+  <script src="assets/js/site.js"></script>
+
+  <script>
+    const CASES = [
+      {
+        slug: 'secureaccess',
+        title: 'SecureAccess — Gestion des Accès Privilégiés',
+        date: '2025-05-20',
+        duration: '8 semaines',
+        status: 'Terminé',
+        roles: 'Développement, Sécurité',
+        summary: 'Étude de cas d’une plateforme PAM Laravel pour mieux contrôler les accès privilégiés et tracer les actions sensibles.',
+        client: 'Service public anonymisé',
+        sector: 'Sécurité / Administration',
+        stack: ['Laravel 12', 'MySQL', 'Tailwind', 'PAM'],
+        image: 'assets/secureaccess/cover.png',
+        gallery: [
+          { src: 'assets/secureaccess/cover.png', alt: 'Aperçu SecureAccess' }
+        ],
+        kpis: [
+          { n: '-40%', l: 'Accès orphelins' },
+          { n: '+100%', l: 'Traçabilité' },
+          { n: '< 2s', l: 'Temps moyen' }
+        ],
+        content: `
+<h2>Contexte</h2>
+<p>Le projet SecureAccess répond à un besoin de gestion des accès sensibles. L’objectif est de réduire les risques liés aux comptes privilégiés, aux actions non tracées et aux droits accordés sans contrôle.</p>
+
+<h2>Objectifs</h2>
+<ul>
+  <li>Centraliser les demandes d’accès privilégiés.</li>
+  <li>Séparer les rôles : administrateur, agent, approbateur et auditeur.</li>
+  <li>Tracer les actions sensibles dans un journal d’audit.</li>
+  <li>Préparer une base solide pour les alertes de sécurité.</li>
+</ul>
+
+<h2>Approche</h2>
+<p>La solution a été pensée avec Laravel, une base MySQL, des middlewares par rôle et une structure modulaire. Chaque utilisateur accède uniquement aux fonctionnalités liées à son rôle.</p>
+
+<h2>Architecture simplifiée</h2>
+<pre><code>[Interface] → [Routes] → [Middleware rôle] → [Contrôleurs] → [Services] → [Base de données]</code></pre>
+
+<h2>Résultats</h2>
+<ul>
+  <li>Meilleure visibilité sur les accès sensibles.</li>
+  <li>Réduction des droits non justifiés.</li>
+  <li>Structure claire pour audit et conformité.</li>
+</ul>
+
+<h2>Leçons apprises</h2>
+<p>La sécurité ne doit pas être ajoutée à la fin d’un projet. Elle doit être pensée dès la modélisation des rôles, des permissions et des journaux.</p>`
+      },
+      {
+        slug: 'task-manager',
+        title: 'Task Management — Gestion des tâches en équipe',
+        date: '2025-11-01',
+        duration: '4 semaines',
+        status: 'Terminé',
+        roles: 'Produit, Développement',
+        summary: 'Étude de cas d’une application de gestion de tâches avec attribution, statuts, progression et filtres.',
+        client: 'Projet interne',
+        sector: 'Productivité / SaaS',
+        stack: ['PHP', 'MySQL', 'Tailwind'],
+        image: 'assets/taskmanager/cover.png',
+        gallery: [
+          { src: 'assets/taskmanager/cover.png', alt: 'Aperçu Task Management' }
+        ],
+        kpis: [
+          { n: '+30%', l: 'Organisation' },
+          { n: '0', l: 'Tâches perdues' },
+          { n: '✔', l: 'Suivi clair' }
+        ],
+        content: `
+<h2>Contexte</h2>
+<p>Dans un travail en équipe, les tâches peuvent facilement se perdre si elles ne sont pas centralisées. Ce projet vise à organiser le travail de manière simple et lisible.</p>
+
+<h2>Objectifs</h2>
+<ul>
+  <li>Créer et attribuer des tâches.</li>
+  <li>Suivre l’état d’avancement.</li>
+  <li>Filtrer les tâches par statut, priorité ou responsable.</li>
+  <li>Améliorer la visibilité sur le travail en cours.</li>
+</ul>
+
+<h2>Approche</h2>
+<p>Le projet repose sur une structure PHP/MySQL avec une interface claire en Tailwind. Le workflow est volontairement simple afin de rester compréhensible pour toute l’équipe.</p>
+
+<h2>Résultats</h2>
+<ul>
+  <li>Meilleure organisation du travail.</li>
+  <li>Suivi plus rapide des responsabilités.</li>
+  <li>Réduction des oublis et des tâches non assignées.</li>
+</ul>
+
+<h2>Leçons apprises</h2>
+<p>Une bonne application de gestion de tâches ne doit pas être compliquée. Elle doit rendre l’information visible rapidement.</p>`
+      },
+      {
+        slug: 'rdv-medical',
+        title: 'Gestion de rendez-vous médical',
+        date: '2024-09-14',
+        duration: '5 semaines',
+        status: 'Terminé',
+        roles: 'Analyse, Développement',
+        summary: 'Étude de cas d’une application de réservation médicale avec créneaux, patients, médecins et suivi administratif.',
+        client: 'Cabinet anonymisé',
+        sector: 'Santé',
+        stack: ['PHP', 'MySQL', 'Notifications'],
+        image: 'assets/rdv/cover.png',
+        gallery: [
+          { src: 'assets/rdv/cover.png', alt: 'Aperçu rendez-vous médical' }
+        ],
+        kpis: [
+          { n: '-25%', l: 'Absences' },
+          { n: '3', l: 'Rôles' },
+          { n: '24/7', l: 'Réservation' }
+        ],
+        content: `
+<h2>Contexte</h2>
+<p>La gestion manuelle des rendez-vous peut créer des erreurs, des doubles réservations ou des oublis. Le projet vise à simplifier la prise de rendez-vous et le suivi des créneaux.</p>
+
+<h2>Objectifs</h2>
+<ul>
+  <li>Permettre aux patients de demander un rendez-vous.</li>
+  <li>Permettre aux médecins de consulter leur planning.</li>
+  <li>Permettre à l’administration de suivre les demandes.</li>
+  <li>Réduire les erreurs de planification.</li>
+</ul>
+
+<h2>Approche</h2>
+<p>L’application est organisée autour de trois vues : administrateur, médecin et patient. Chaque rôle voit les informations utiles à son activité.</p>
+
+<h2>Résultats</h2>
+<ul>
+  <li>Planning plus clair.</li>
+  <li>Suivi plus simple des patients.</li>
+  <li>Réduction des risques de confusion dans les créneaux.</li>
+</ul>
+
+<h2>Leçons apprises</h2>
+<p>Dans une application de santé, la lisibilité de l’interface est aussi importante que la logique technique.</p>`
+      },
+      {
+        slug: 'stock',
+        title: 'Gestion de Stock (C# / SQL Server)',
+        date: '2024-06-01',
+        duration: '6 semaines',
+        status: 'Terminé',
+        roles: 'Développement',
+        summary: 'Étude de cas d’une application desktop pour suivre les produits, entrées, sorties, utilisateurs et historiques.',
+        client: 'PME anonymisée',
+        sector: 'Gestion / Distribution',
+        stack: ['C#', '.NET', 'WinForms', 'SQL Server'],
+        image: 'assets/stock/cover.png',
+        gallery: [
+          { src: 'assets/stock/cover.png', alt: 'Aperçu gestion de stock' }
+        ],
+        kpis: [
+          { n: '0', l: 'Ruptures' },
+          { n: '4', l: 'Profils' },
+          { n: 'OK', l: 'Historique' }
+        ],
+        content: `
+<h2>Contexte</h2>
+<p>La gestion de stock demande un suivi précis des produits, des entrées, des sorties et des utilisateurs. Ce projet répond à un besoin de centralisation et de fiabilité.</p>
+
+<h2>Objectifs</h2>
+<ul>
+  <li>Gérer les produits.</li>
+  <li>Enregistrer les entrées et sorties de stock.</li>
+  <li>Suivre les utilisateurs et leurs actions.</li>
+  <li>Réduire les erreurs de suivi manuel.</li>
+</ul>
+
+<h2>Approche</h2>
+<p>L’application a été développée en C# avec SQL Server. Elle utilise des formulaires dédiés pour chaque opération : produits, mouvements, utilisateurs et historiques.</p>
+
+<h2>Résultats</h2>
+<ul>
+  <li>Meilleur suivi des mouvements.</li>
+  <li>Historique plus clair.</li>
+  <li>Base fiable pour ajouter des rapports plus avancés.</li>
+</ul>
+
+<h2>Leçons apprises</h2>
+<p>Une application desktop reste pertinente lorsqu’elle répond à un besoin local précis, surtout pour la gestion interne.</p>`
+      }
+    ].sort((a, b) => new Date(b.date) - new Date(a.date));
+
+    function slugify(text) {
+      return (text || '')
+        .trim()
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/\p{Diacritic}/gu, '')
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/(^-|-$)/g, '');
+    }
+
+    const params = new URLSearchParams(location.search);
+    const slug = params.get('slug') || CASES[0].slug;
+    const index = CASES.findIndex((item) => item.slug === slug);
+    const study = CASES[index] || CASES[0];
+
+    document.title = `${study.title} — Étude de cas — MWILAMBWE NYOTA Esther`;
+    document.querySelector('meta[name="description"]').setAttribute('content', study.summary);
+
+    const ld = document.createElement('script');
+    ld.type = 'application/ld+json';
+    ld.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'CreativeWork',
+      name: study.title,
+      datePublished: study.date,
+      description: study.summary,
+      author: {
+        '@type': 'Person',
+        name: 'MWILAMBWE NYOTA Esther'
+      },
+      about: study.sector,
+      keywords: study.stack.join(', ')
+    });
+    document.head.appendChild(ld);
+
+    document.getElementById('title').textContent = study.title;
+    document.getElementById('summary').textContent = study.summary;
+    document.getElementById('status').textContent = study.status;
+    document.getElementById('date').textContent = new Date(study.date).toLocaleDateString('fr-FR', { dateStyle: 'long' });
+    document.getElementById('dur').textContent = study.duration;
+    document.getElementById('roles').textContent = `Rôles : ${study.roles}`;
+    document.getElementById('client').textContent = study.client;
+    document.getElementById('sector').textContent = study.sector;
+    document.getElementById('stack').textContent = study.stack.join(', ');
+
+    const coverImg = document.getElementById('coverImg');
+    coverImg.src = study.image;
+    coverImg.alt = `Image de couverture — ${study.title}`;
+
+    const gallery = document.getElementById('gallery');
+    gallery.innerHTML = study.gallery.map((item) => `
+      <button type="button" class="group relative natural-card rounded-[1.35rem] overflow-hidden">
+        <img src="${item.src}" alt="${item.alt}" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-[1.04]">
+        <span class="absolute bottom-3 right-3 text-[11px] px-3 py-1 rounded-full bg-black/60 text-white opacity-0 group-hover:opacity-100 transition">
+          Agrandir
+        </span>
+      </button>
+    `).join('');
+
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+
+    gallery.querySelectorAll('button').forEach((button, i) => {
+      button.addEventListener('click', () => {
+        lbImg.src = study.gallery[i].src;
+        lbImg.alt = study.gallery[i].alt;
+        lightbox.showModal();
+      });
+    });
+
+    document.getElementById('lbClose').addEventListener('click', () => lightbox.close());
+
+    lightbox.addEventListener('click', (event) => {
+      if (event.target === lightbox) lightbox.close();
+    });
+
+    const [k1, k2, k3] = study.kpis || [];
+
+    if (k1) {
+      document.getElementById('kpi1').textContent = k1.n;
+      document.getElementById('kpi1l').textContent = k1.l;
+    }
+
+    if (k2) {
+      document.getElementById('kpi2').textContent = k2.n;
+      document.getElementById('kpi2l').textContent = k2.l;
+    }
+
+    if (k3) {
+      document.getElementById('kpi3').textContent = k3.n;
+      document.getElementById('kpi3l').textContent = k3.l;
+    }
+
+    const content = document.getElementById('content');
+    content.innerHTML = study.content || '<p>Contenu à venir.</p>';
+
+    const toc = document.getElementById('toc');
+
+    content.querySelectorAll('h2, h3').forEach((heading) => {
+      const id = slugify(heading.textContent);
+      heading.id = id;
+
+      const li = document.createElement('li');
+      li.innerHTML = `
+        <a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#${id}">
+          ${heading.tagName === 'H3' ? '— ' : ''}${heading.textContent}
+        </a>
+      `;
+
+      toc.appendChild(li);
+    });
+
+    document.getElementById('copyLink').addEventListener('click', () => {
+      navigator.clipboard.writeText(location.href).then(() => {
+        const button = document.getElementById('copyLink');
+        button.textContent = 'Lien copié ✓';
+
+        setTimeout(() => {
+          button.textContent = 'Copier le lien';
+        }, 1500);
+      });
+    });
+
+    document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+    document.getElementById('shareMail').href = `mailto:?subject=${encodeURIComponent(study.title)}&body=${encodeURIComponent(location.href)}`;
+
+    const prev = CASES[index + 1];
+    const next = CASES[index - 1];
+
+    document.getElementById('prevnext').innerHTML = `
+      ${prev ? `<a class="text-moss dark:text-emerald-300 font-semibold hover:underline" href="etude.html?slug=${encodeURIComponent(prev.slug)}">← ${prev.title}</a>` : ''}
+      ${prev && next ? ' • ' : ''}
+      ${next ? `<a class="text-moss dark:text-emerald-300 font-semibold hover:underline" href="etude.html?slug=${encodeURIComponent(next.slug)}">${next.title} →</a>` : ''}
+    `;
+  </script>
+</body>
+</html>

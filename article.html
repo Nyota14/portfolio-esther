@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Article — MWILAMBWE NYOTA Esther</title>
+  <meta name="description" content="Article technique de MWILAMBWE NYOTA Esther.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Theme color compatible -->
+  <meta name="theme-color" content="#f7f1e8">
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Pré-thème -->
+  <script>
+    (function () {
+      const stored = localStorage.getItem('theme');
+      if (stored === 'dark') document.documentElement.classList.add('dark');
+      else document.documentElement.classList.remove('dark');
+    })();
+  </script>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'Avenir', 'Segoe UI', 'Roboto', 'Ubuntu', 'Cantarell', 'Noto Sans', 'Helvetica Neue', 'Arial', 'sans-serif']
+          },
+          colors: {
+            paper: '#f7f1e8',
+            cream: '#fffaf2',
+            ink: '#172033',
+            moss: '#3f6f5f',
+            mossDark: '#24483e',
+            clay: '#b66a45',
+            sand: '#e9dcc9',
+            night: '#0b1120'
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(23, 32, 51, 0.10)',
+            glow: '0 24px 70px rgba(79, 70, 229, 0.18)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Highlight.js -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+  <!-- CSS global -->
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <style>
+    pre,
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    #progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      width: 0%;
+      z-index: 80;
+    }
+
+    .article-body :is(h2, h3) {
+      scroll-margin-top: 6rem;
+    }
+  </style>
+</head>
+
+<body class="font-sans bg-paper text-ink dark:bg-night dark:text-slate-100 antialiased paper-texture">
+  <div id="progress" class="bg-moss dark:bg-emerald-300"></div>
+
+  <a href="#contenu" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-slate-900 focus:px-3 focus:py-1 rounded">
+    Aller au contenu
+  </a>
+
+  <!-- Header séparé -->
+  <div id="site-header"></div>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="soft-blob -top-20 -left-24 w-80 h-80 bg-amber-200/70 dark:bg-indigo-700/30"></div>
+    <div class="soft-blob top-28 right-[-7rem] w-96 h-96 bg-emerald-200/60 dark:bg-emerald-600/20"></div>
+
+    <div class="max-w-6xl mx-auto px-4 py-14 sm:py-16">
+      <div class="max-w-4xl">
+        <p class="section-label text-moss dark:text-emerald-300">Article technique</p>
+
+        <h1 id="title" class="mt-3 text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+          Titre de l’article
+        </h1>
+
+        <div class="mt-4 flex flex-wrap items-center gap-3 text-sm text-slate-600 dark:text-slate-400">
+          <time id="date"></time>
+          <span aria-hidden="true">•</span>
+          <span id="read"></span>
+          <span id="tags" class="flex flex-wrap gap-2"></span>
+        </div>
+
+        <p id="summary" class="mt-4 max-w-3xl text-slate-700 dark:text-slate-300 leading-relaxed"></p>
+
+        <div class="mt-5 flex flex-wrap items-center gap-3 text-sm">
+          <a id="back" href="articles.html" class="text-moss dark:text-emerald-300 font-semibold hover:underline">← Tous les articles</a>
+          <button id="copyLink" class="text-moss dark:text-emerald-300 font-semibold hover:underline">Copier le lien</button>
+          <a id="shareMail" href="#" class="text-moss dark:text-emerald-300 font-semibold hover:underline">Partager par email</a>
+          <button id="printBtn" class="text-moss dark:text-emerald-300 font-semibold hover:underline">Imprimer</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="contenu" class="max-w-6xl mx-auto px-4 pb-16">
+    <div class="grid lg:grid-cols-4 gap-8">
+      <!-- SOMMAIRE -->
+      <aside class="lg:col-span-1">
+        <nav class="sticky top-24 natural-card rounded-[1.5rem] p-5">
+          <h2 class="text-sm font-extrabold">Sommaire</h2>
+          <ol id="toc" class="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-400"></ol>
+        </nav>
+      </aside>
+
+      <!-- ARTICLE -->
+      <article class="lg:col-span-3">
+        <figure class="natural-card rounded-[1.75rem] overflow-hidden">
+          <img id="cover" src="" alt="" class="w-full h-64 sm:h-80 object-cover">
+        </figure>
+
+        <div id="content" class="article-body prose prose-slate dark:prose-invert max-w-none mt-8 natural-card rounded-[1.75rem] p-6 sm:p-8"></div>
+
+        <hr class="my-8 border-slate-900/10 dark:border-white/10">
+
+        <div class="flex flex-wrap items-center justify-between gap-3 text-sm">
+          <div id="prevnext"></div>
+          <a id="cta" href="index.html#contact" class="inline-flex items-center rounded-full px-4 py-2 border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 hover:bg-white dark:hover:bg-white/10 font-semibold">
+            Discuter d’un projet →
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer séparé -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts globaux -->
+  <script src="assets/js/includes.js"></script>
+  <script src="assets/js/site.js"></script>
+
+  <script>
+    const POSTS = [
+      {
+        slug: 'moindre-privilege-laravel',
+        title: 'Mettre en place le moindre privilège dans Laravel',
+        date: '2025-06-12',
+        summary: 'RBAC, middlewares, policies et bonnes pratiques pour réduire la surface d’attaque.',
+        tags: ['Laravel', 'RBAC', 'Sécurité'],
+        accent: '#4f46e5',
+        second: '#3f6f5f',
+        content: `
+<h2>Contexte</h2>
+<p>Le principe du moindre privilège consiste à donner à chaque utilisateur uniquement les droits nécessaires pour accomplir son travail. Dans une application Laravel, cela évite qu’un rôle simple puisse accéder à des fonctions sensibles comme la validation, la suppression ou l’administration.</p>
+
+<h2>Modélisation des rôles</h2>
+<p>Il faut éviter de créer trop de rôles sans logique claire. Une bonne base consiste à définir quelques rôles principaux, puis à les associer à des permissions précises.</p>
+
+<ul>
+  <li><strong>Admin</strong> : gestion globale de l’application.</li>
+  <li><strong>Agent</strong> : création et suivi des demandes.</li>
+  <li><strong>Approbateur</strong> : validation ou rejet des demandes sensibles.</li>
+  <li><strong>Auditeur</strong> : consultation des journaux sans modification.</li>
+</ul>
+
+<h2>Middleware par rôle</h2>
+<p>Le middleware permet de bloquer l’accès à certaines routes avant même d’arriver au contrôleur.</p>
+
+<pre><code class="language-php">// app/Http/Middleware/EnsureRole.php
+
+public function handle($request, Closure $next, $role)
+{
+    if (!auth()->check() || !auth()->user()->hasRole($role)) {
+        abort(403);
+    }
+
+    return $next($request);
+}</code></pre>
+
+<h2>Policies</h2>
+<p>Les policies sont utiles quand la décision dépend du contexte. Par exemple, un approbateur peut valider une demande uniquement si elle est encore en attente.</p>
+
+<pre><code class="language-php">// app/Policies/AccessRequestPolicy.php
+
+public function approve(User $user, AccessRequest $request)
+{
+    return $user->hasRole('approbateur')
+        && $request->status === 'pending';
+}</code></pre>
+
+<h2>Bonnes pratiques</h2>
+<ul>
+  <li>Ne jamais vérifier uniquement le rôle côté interface.</li>
+  <li>Protéger chaque action sensible côté serveur.</li>
+  <li>Tracer les refus d’accès importants.</li>
+  <li>Éviter les rôles trop puissants utilisés par défaut.</li>
+</ul>
+
+<h2>Résultats</h2>
+<p>Une architecture basée sur le moindre privilège rend l’application plus simple à auditer, limite les erreurs humaines et réduit les risques liés aux accès excessifs.</p>
+`
+      },
+      {
+        slug: 'audit-log-actions-sensibles',
+        title: 'Journalisation des actions sensibles (Audit Log)',
+        date: '2025-05-28',
+        summary: 'Capturer qui fait quoi, quand et où : schéma SQL, traçabilité, exemptions et performances.',
+        tags: ['Sécurité', 'MySQL', 'Laravel'],
+        accent: '#16a34a',
+        second: '#0f172a',
+        content: `
+<h2>Pourquoi un audit log ?</h2>
+<p>Un audit log permet de conserver une trace claire des actions importantes dans une application. Il répond à trois questions essentielles : qui a fait quoi, quand, et depuis quel contexte.</p>
+
+<h2>Actions à journaliser</h2>
+<p>Toutes les actions ne doivent pas forcément être enregistrées. L’objectif est de cibler les opérations sensibles.</p>
+
+<ul>
+  <li>Connexion et déconnexion.</li>
+  <li>Création, modification ou suppression d’un utilisateur.</li>
+  <li>Changement de rôle ou de permission.</li>
+  <li>Validation ou rejet d’une demande.</li>
+  <li>Exportation de données sensibles.</li>
+</ul>
+
+<h2>Schéma SQL minimal</h2>
+
+<pre><code class="language-sql">CREATE TABLE audit_logs (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    user_id BIGINT NULL,
+    action VARCHAR(100) NOT NULL,
+    entity VARCHAR(100) NOT NULL,
+    entity_id BIGINT NULL,
+    meta JSON NULL,
+    ip VARCHAR(45) NULL,
+    user_agent TEXT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);</code></pre>
+
+<h2>Intégration Laravel</h2>
+<p>Dans Laravel, on peut journaliser les actions via des observers, des events ou un service dédié. L’approche par service est souvent plus claire.</p>
+
+<pre><code class="language-php">AuditLog::create([
+    'user_id' => auth()->id(),
+    'action' => 'user.role_updated',
+    'entity' => 'users',
+    'entity_id' => $user->id,
+    'meta' => [
+        'old_role' => $oldRole,
+        'new_role' => $newRole,
+    ],
+    'ip' => request()->ip(),
+    'user_agent' => request()->userAgent(),
+]);</code></pre>
+
+<h2>Performance</h2>
+<p>Un audit log peut vite devenir volumineux. Il faut donc prévoir des index et une stratégie d’archivage.</p>
+
+<ul>
+  <li>Indexer <code>user_id</code>, <code>action</code> et <code>created_at</code>.</li>
+  <li>Éviter de stocker des données trop lourdes dans <code>meta</code>.</li>
+  <li>Prévoir une pagination côté interface.</li>
+  <li>Archiver les anciens logs si nécessaire.</li>
+</ul>
+
+<h2>Conclusion</h2>
+<p>La journalisation est une base importante pour la sécurité, la conformité et la compréhension des incidents. Elle ne remplace pas les contrôles d’accès, mais elle permet de vérifier ce qui s’est réellement passé.</p>
+`
+      },
+      {
+        slug: 'securiser-formulaires-csrf-xss',
+        title: 'Sécuriser les formulaires : CSRF, XSS & validation',
+        date: '2024-12-10',
+        summary: 'Guidelines pratiques pour protéger vos points d’entrée et éviter les failles courantes.',
+        tags: ['Sécurité', 'XSS', 'Laravel'],
+        accent: '#a21caf',
+        second: '#b66a45',
+        content: `
+<h2>Le formulaire est un point d’entrée</h2>
+<p>Chaque formulaire permet à un utilisateur d’envoyer des données vers l’application. Sans validation stricte, il peut devenir une porte d’entrée pour des attaques.</p>
+
+<h2>Protection CSRF</h2>
+<p>Dans Laravel, les formulaires doivent inclure le token CSRF afin d’empêcher l’envoi d’actions non autorisées depuis un autre site.</p>
+
+<pre><code class="language-php">&lt;form method="POST" action="/contact"&gt;
+    @csrf
+
+    &lt;input type="email" name="email"&gt;
+    &lt;textarea name="message"&gt;&lt;/textarea&gt;
+
+    &lt;button type="submit"&gt;Envoyer&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+
+<h2>Protection XSS</h2>
+<p>Pour limiter les attaques XSS, il faut échapper les données affichées et éviter d’injecter du HTML non contrôlé.</p>
+
+<ul>
+  <li>Utiliser <code>{{ $value }}</code> au lieu de <code>{!! $value !!}</code>.</li>
+  <li>Filtrer les champs texte longs.</li>
+  <li>Limiter les balises HTML autorisées si nécessaire.</li>
+</ul>
+
+<h2>Validation serveur</h2>
+
+<pre><code class="language-php">$request->validate([
+    'email' => ['required', 'email'],
+    'message' => ['required', 'string', 'min:20', 'max:2000'],
+]);</code></pre>
+
+<h2>Conclusion</h2>
+<p>Une bonne sécurité de formulaire repose sur trois réflexes : vérifier l’origine de la requête, valider les données côté serveur et échapper tout contenu affiché.</p>
+`
+      },
+      {
+        slug: 'rbac-permissions-laravel',
+        title: 'RBAC & permissions : concevoir des rôles maintenables',
+        date: '2024-10-08',
+        summary: 'Stratégies de groupement de permissions, séparation des responsabilités et héritage minimal.',
+        tags: ['RBAC', 'Laravel'],
+        accent: '#2563eb',
+        second: '#3f6f5f',
+        content: `
+<h2>Définir les rôles avant les permissions</h2>
+<p>Un système RBAC clair commence par une bonne compréhension des responsabilités. Il ne faut pas créer des permissions au hasard, mais partir des besoins métier.</p>
+
+<h2>Exemple de groupes de permissions</h2>
+
+<pre><code class="language-text">users.view
+users.create
+users.update
+users.delete
+
+requests.view
+requests.create
+requests.approve
+requests.reject
+
+audit.view
+audit.export</code></pre>
+
+<h2>Limiter l’héritage</h2>
+<p>L’héritage de rôles peut devenir dangereux si un rôle récupère trop de permissions sans contrôle. Une alternative plus simple consiste à composer les rôles avec des groupes de permissions.</p>
+
+<h2>Bonnes pratiques</h2>
+<ul>
+  <li>Nommer les permissions avec un format stable.</li>
+  <li>Documenter chaque rôle.</li>
+  <li>Éviter les permissions implicites.</li>
+  <li>Vérifier régulièrement les accès attribués.</li>
+</ul>
+
+<h2>Conclusion</h2>
+<p>Un RBAC maintenable est un système lisible, documenté et aligné avec les responsabilités réelles des utilisateurs.</p>
+`
+      }
+    ].sort((a, b) => new Date(b.date) - new Date(a.date));
+
+    function coverSvg(post) {
+      const title = post.title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const tag = post.tags[0] || 'Article';
+
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="${post.second || '#0f172a'}"/>
+              <stop offset="1" stop-color="${post.accent || '#4f46e5'}"/>
+            </linearGradient>
+            <radialGradient id="r" cx="35%" cy="25%" r="70%">
+              <stop offset="0" stop-color="#fff7ed" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#fff7ed" stop-opacity="0"/>
+            </radialGradient>
+            <pattern id="p" width="34" height="34" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".22"/>
+            </pattern>
+          </defs>
+
+          <rect width="900" height="520" fill="url(#g)"/>
+          <rect width="900" height="520" fill="url(#p)"/>
+          <circle cx="740" cy="90" r="160" fill="url(#r)"/>
+          <circle cx="110" cy="430" r="210" fill="#fff7ed" opacity=".12"/>
+
+          <g transform="translate(70 72)">
+            <rect x="0" y="0" width="180" height="48" rx="24" fill="#fff7ed" opacity=".86"/>
+            <text x="28" y="31" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#172033">${tag}</text>
+          </g>
+
+          <text x="70" y="245" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="850" fill="#fff7ed">
+            <tspan x="70" dy="0">${title.length > 34 ? title.slice(0, 34) + '…' : title}</tspan>
+          </text>
+
+          <text x="70" y="330" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#fff7ed" opacity=".82">
+            MWILAMBWE NYOTA Esther · Notes techniques
+          </text>
+
+          <path d="M690 330c38-70 108-72 140-24 31 47-5 113-82 118-62 4-88-39-58-94Z" fill="#fff7ed" opacity=".18"/>
+          <path d="M700 350c25-44 69-46 91-16 22 30 2 73-48 79-43 5-63-25-43-63Z" fill="#fff7ed" opacity=".24"/>
+        </svg>
+      `;
+
+      return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+    }
+
+    function readingTimeFromHTML(html) {
+      const words = html.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
+      return `${Math.max(1, Math.round(words / 200))} min`;
+    }
+
+    function slugify(text) {
+      return text
+        .trim()
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/\p{Diacritic}/gu, '')
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/(^-|-$)/g, '');
+    }
+
+    const params = new URLSearchParams(location.search);
+    const slug = params.get('slug') || POSTS[0].slug;
+    const index = POSTS.findIndex((post) => post.slug === slug);
+    const post = POSTS[index] || POSTS[0];
+
+    document.title = `${post.title} — MWILAMBWE NYOTA Esther`;
+    document.querySelector('meta[name="description"]').setAttribute('content', post.summary);
+
+    const ld = document.createElement('script');
+    ld.type = 'application/ld+json';
+    ld.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: post.title,
+      datePublished: post.date,
+      description: post.summary,
+      author: {
+        '@type': 'Person',
+        name: 'MWILAMBWE NYOTA Esther'
+      },
+      keywords: post.tags.join(', ')
+    });
+    document.head.appendChild(ld);
+
+    document.getElementById('title').textContent = post.title;
+    document.getElementById('date').textContent = new Date(post.date).toLocaleDateString('fr-FR', { dateStyle: 'long' });
+    document.getElementById('read').textContent = readingTimeFromHTML(post.content);
+    document.getElementById('summary').textContent = post.summary;
+
+    const cover = document.getElementById('cover');
+    cover.src = coverSvg(post);
+    cover.alt = `Image de couverture — ${post.title}`;
+
+    const tags = document.getElementById('tags');
+    tags.innerHTML = post.tags.map((tag) => `
+      <a class="chip px-2 py-1 rounded-full text-xs" href="articles.html#${encodeURIComponent(tag)}">#${tag}</a>
+    `).join('');
+
+    const content = document.getElementById('content');
+    content.innerHTML = post.content;
+
+    const toc = document.getElementById('toc');
+    content.querySelectorAll('h2, h3').forEach((heading) => {
+      const id = slugify(heading.textContent);
+      heading.id = id;
+
+      const li = document.createElement('li');
+      li.innerHTML = `
+        <a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#${id}">
+          ${heading.tagName === 'H3' ? '— ' : ''}${heading.textContent}
+        </a>
+      `;
+
+      toc.appendChild(li);
+    });
+
+    hljs.highlightAll();
+
+    document.getElementById('copyLink').addEventListener('click', () => {
+      navigator.clipboard.writeText(location.href).then(() => {
+        const button = document.getElementById('copyLink');
+        button.textContent = 'Lien copié ✓';
+
+        setTimeout(() => {
+          button.textContent = 'Copier le lien';
+        }, 1500);
+      });
+    });
+
+    document.getElementById('shareMail').href = `mailto:?subject=${encodeURIComponent(post.title)}&body=${encodeURIComponent(location.href)}`;
+
+    const prev = POSTS[index + 1];
+    const next = POSTS[index - 1];
+
+    document.getElementById('prevnext').innerHTML = `
+      ${prev ? `<a class="text-moss dark:text-emerald-300 font-semibold hover:underline" href="article.html?slug=${encodeURIComponent(prev.slug)}">← ${prev.title}</a>` : ''}
+      ${prev && next ? ' • ' : ''}
+      ${next ? `<a class="text-moss dark:text-emerald-300 font-semibold hover:underline" href="article.html?slug=${encodeURIComponent(next.slug)}">${next.title} →</a>` : ''}
+    `;
+
+    const progress = document.getElementById('progress');
+
+    function updateProgress() {
+      const article = document.getElementById('contenu');
+      const total = article.scrollHeight - window.innerHeight;
+      const current = window.scrollY - article.offsetTop + 1;
+      const percent = Math.max(0, Math.min(1, current / total));
+
+      progress.style.width = `${percent * 100}%`;
+    }
+
+    document.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
+  </script>
+</body>
+</html>

@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Projet — MWILAMBWE NYOTA Esther</title>
+  <meta name="description" content="Détails d’un projet de MWILAMBWE NYOTA Esther : résumé, stack, fonctionnalités, architecture, résultats et prochaines étapes.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
+
+  <meta name="theme-color" content="#f7f1e8">
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Pré-thème -->
+  <script>
+    (function () {
+      const stored = localStorage.getItem('theme');
+      if (stored === 'dark') document.documentElement.classList.add('dark');
+      else document.documentElement.classList.remove('dark');
+    })();
+  </script>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'Avenir', 'Segoe UI', 'Roboto', 'Ubuntu', 'Cantarell', 'Noto Sans', 'Helvetica Neue', 'Arial', 'sans-serif']
+          },
+          colors: {
+            paper: '#f7f1e8',
+            cream: '#fffaf2',
+            ink: '#172033',
+            moss: '#3f6f5f',
+            mossDark: '#24483e',
+            clay: '#b66a45',
+            sand: '#e9dcc9',
+            night: '#0b1120'
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(23, 32, 51, 0.10)',
+            glow: '0 24px 70px rgba(79, 70, 229, 0.18)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS global -->
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <style>
+    .badge {
+      border: 1px solid rgba(23, 32, 51, .12);
+      background: rgba(255, 255, 255, .58);
+      padding: .35rem .7rem;
+      border-radius: 9999px;
+      font-size: .75rem;
+      font-weight: 700;
+    }
+
+    .dark .badge {
+      border-color: rgba(255, 255, 255, .12);
+      background: rgba(255, 255, 255, .06);
+    }
+
+    .project-body :is(h2, h3) {
+      scroll-margin-top: 6rem;
+    }
+  </style>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Projet — MWILAMBWE NYOTA Esther">
+  <meta property="og:description" content="Détails d’un projet : résumé, stack, fonctionnalités et résultats.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="favicon.svg">
+  <meta property="og:locale" content="fr_FR">
+</head>
+
+<body class="font-sans bg-paper text-ink dark:bg-night dark:text-slate-100 antialiased paper-texture">
+  <a href="#contenu" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-slate-900 focus:px-3 focus:py-1 rounded">
+    Aller au contenu
+  </a>
+
+  <!-- Header séparé -->
+  <div id="site-header"></div>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="soft-blob -top-20 -left-24 w-80 h-80 bg-amber-200/70 dark:bg-indigo-700/30"></div>
+    <div class="soft-blob top-28 right-[-7rem] w-96 h-96 bg-emerald-200/60 dark:bg-emerald-600/20"></div>
+
+    <div class="max-w-6xl mx-auto px-4 py-14 sm:py-16">
+      <div class="max-w-4xl">
+        <p class="section-label text-moss dark:text-emerald-300">Détail projet</p>
+
+        <div class="mt-4 flex flex-wrap items-center gap-2 text-xs">
+          <span id="status" class="badge">Statut</span>
+          <span id="date" class="badge">Date</span>
+          <span id="cats" class="badge">Catégorie</span>
+        </div>
+
+        <h1 id="title" class="mt-4 text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+          Titre du projet
+        </h1>
+
+        <p id="summary" class="mt-4 max-w-3xl text-slate-700 dark:text-slate-300 leading-relaxed"></p>
+
+        <div class="mt-5 flex flex-wrap items-center gap-3 text-sm">
+          <a href="projets.html" class="text-moss dark:text-emerald-300 font-semibold hover:underline">← Tous les projets</a>
+          <button id="copyLink" class="text-moss dark:text-emerald-300 font-semibold hover:underline">Copier le lien</button>
+          <a id="shareMail" href="#" class="text-moss dark:text-emerald-300 font-semibold hover:underline">Partager par email</a>
+          <button id="printBtn" class="text-moss dark:text-emerald-300 font-semibold hover:underline">Imprimer</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="contenu" class="max-w-6xl mx-auto px-4 pb-16">
+    <div class="grid lg:grid-cols-4 gap-8">
+      <!-- SIDEBAR -->
+      <aside class="lg:col-span-1 space-y-4">
+        <section class="natural-card rounded-[1.5rem] p-5 text-sm">
+          <h2 class="font-extrabold">Tech & rôles</h2>
+
+          <dl class="mt-4 space-y-3">
+            <div class="flex justify-between gap-3">
+              <dt class="text-slate-500 dark:text-slate-400">Stack</dt>
+              <dd id="stack" class="text-right font-semibold"></dd>
+            </div>
+
+            <div class="flex justify-between gap-3">
+              <dt class="text-slate-500 dark:text-slate-400">Rôles</dt>
+              <dd id="roles" class="text-right font-semibold">dev</dd>
+            </div>
+
+            <div class="flex justify-between gap-3">
+              <dt class="text-slate-500 dark:text-slate-400">Liens</dt>
+              <dd class="text-right">
+                <a id="repo" class="text-moss dark:text-emerald-300 hover:underline font-semibold" target="_blank" rel="noreferrer">Code</a>
+                <span class="text-slate-400"> • </span>
+                <a id="demo" class="text-moss dark:text-emerald-300 hover:underline font-semibold" target="_blank" rel="noreferrer">Démo</a>
+              </dd>
+            </div>
+          </dl>
+
+          <div id="tags" class="mt-4 flex flex-wrap gap-2"></div>
+        </section>
+
+        <section class="grid grid-cols-3 gap-2">
+          <div class="natural-card rounded-2xl p-3 text-center">
+            <div id="kpi1" class="text-xl font-extrabold">KPI</div>
+            <p id="kpi1l" class="text-[11px] text-slate-500 dark:text-slate-400">Libellé</p>
+          </div>
+
+          <div class="natural-card rounded-2xl p-3 text-center">
+            <div id="kpi2" class="text-xl font-extrabold">KPI</div>
+            <p id="kpi2l" class="text-[11px] text-slate-500 dark:text-slate-400">Libellé</p>
+          </div>
+
+          <div class="natural-card rounded-2xl p-3 text-center">
+            <div id="kpi3" class="text-xl font-extrabold">KPI</div>
+            <p id="kpi3l" class="text-[11px] text-slate-500 dark:text-slate-400">Libellé</p>
+          </div>
+        </section>
+
+        <nav class="natural-card rounded-[1.5rem] p-5">
+          <h2 class="text-sm font-extrabold">Sommaire</h2>
+          <ol id="toc" class="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-400"></ol>
+        </nav>
+      </aside>
+
+      <!-- CONTENU -->
+      <article class="lg:col-span-3">
+        <figure class="natural-card rounded-[1.75rem] overflow-hidden">
+          <img id="coverImg" src="" alt="" class="w-full h-64 sm:h-80 object-cover">
+        </figure>
+
+        <div id="content" class="project-body prose prose-slate dark:prose-invert max-w-none mt-8 natural-card rounded-[1.75rem] p-6 sm:p-8"></div>
+
+        <hr class="my-8 border-slate-900/10 dark:border-white/10">
+
+        <div class="flex flex-wrap items-center justify-between gap-3 text-sm">
+          <div id="prevnext"></div>
+          <a href="index.html#contact" class="inline-flex items-center rounded-full px-4 py-2 border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 hover:bg-white dark:hover:bg-white/10 font-semibold">
+            Demander une démo →
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer séparé -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts globaux -->
+  <script src="assets/js/includes.js"></script>
+  <script src="assets/js/site.js"></script>
+
+  <script>
+    const PROJECTS = [
+      {
+        slug: 'secureaccess',
+        title: 'SecureAccess — Gestion des Accès Privilégiés',
+        date: '2025-05-20',
+        status: 'Terminé',
+        categories: ['Web', 'Sécurité'],
+        stack: ['Laravel 12', 'MySQL', 'Tailwind', 'PAM'],
+        roles: 'Développement, Sécurité',
+        tags: ['RBAC', 'Audit Log', 'Alertes', 'Multi-rôles'],
+        image: 'assets/secureaccess/cover.png',
+        repo: '#',
+        demo: '#',
+        summary: 'Plateforme PAM Laravel pour centraliser les rôles, tracer les actions sensibles et suivre les accès privilégiés.',
+        kpis: [
+          { n: '-40%', l: 'Accès orphelins' },
+          { n: '+100%', l: 'Traçabilité' },
+          { n: '< 2s', l: 'Temps moyen' }
+        ],
+        content: `
+<h2>Résumé</h2>
+<p>SecureAccess est une plateforme PAM construite avec Laravel. Elle permet de mieux gérer les accès privilégiés, les rôles utilisateurs, les demandes sensibles et la journalisation des actions.</p>
+
+<h2>Fonctionnalités clés</h2>
+<ul>
+  <li>Authentification avec rôles et redirections dédiées.</li>
+  <li>Gestion des demandes d’accès et validation par approbateur.</li>
+  <li>Journalisation des actions sensibles.</li>
+  <li>Base pour alertes de sécurité et supervision.</li>
+</ul>
+
+<h2>Architecture simplifiée</h2>
+<pre><code>[Interface] → [Routes] → [Middleware rôle] → [Contrôleurs] → [Services] → [Base de données]</code></pre>
+
+<h2>Résultats</h2>
+<ul>
+  <li>Meilleure visibilité sur les accès sensibles.</li>
+  <li>Réduction des accès non justifiés.</li>
+  <li>Structure claire pour audit et conformité.</li>
+</ul>`
+      },
+      {
+        slug: 'task-manager',
+        title: 'Task Management — Gestion des tâches en équipe',
+        date: '2025-11-01',
+        status: 'Terminé',
+        categories: ['Web', 'SaaS'],
+        stack: ['PHP', 'MySQL', 'Tailwind', 'Auth & Rôles'],
+        roles: 'Produit, Développement',
+        tags: ['Kanban', 'Progression', 'Filtres'],
+        image: 'assets/taskmanager/cover.png',
+        repo: '#',
+        demo: '#',
+        summary: 'Application de gestion collaborative des tâches avec attribution, statuts, suivi de progression et filtres.',
+        kpis: [
+          { n: '+30%', l: 'Organisation' },
+          { n: '0', l: 'Tâches perdues' },
+          { n: '✔', l: 'Suivi clair' }
+        ],
+        content: `
+<h2>Résumé</h2>
+<p>Task Management permet de créer, attribuer, suivre et organiser les tâches d’une équipe. Le projet met l’accent sur la clarté du workflow et la visibilité sur l’avancement.</p>
+
+<h2>Fonctionnalités</h2>
+<ul>
+  <li>Création et attribution des tâches.</li>
+  <li>Statuts : Nouveau, En cours, Revue, Terminé.</li>
+  <li>Recherche, filtres et priorités.</li>
+  <li>Vue de progression par membre ou par projet.</li>
+</ul>
+
+<h2>Résultat</h2>
+<p>L’application facilite le suivi du travail, réduit les oublis et rend les responsabilités plus visibles.</p>`
+      },
+      {
+        slug: 'rdv-medical',
+        title: 'Gestion de rendez-vous médical',
+        date: '2024-09-14',
+        status: 'Terminé',
+        categories: ['Web', 'Santé'],
+        stack: ['PHP', 'MySQL', 'Notifications'],
+        roles: 'Analyse, Développement',
+        tags: ['RDV', 'Créneaux', 'Rappels'],
+        image: 'assets/rdv/cover.png',
+        repo: '#',
+        demo: '#',
+        summary: 'Application de réservation médicale avec gestion des créneaux, rappels et vues adaptées aux rôles.',
+        kpis: [
+          { n: '-25%', l: 'Absences' },
+          { n: '3', l: 'Rôles' },
+          { n: '24/7', l: 'Réservation' }
+        ],
+        content: `
+<h2>Résumé</h2>
+<p>Ce projet permet à un patient de demander un rendez-vous, à un médecin de gérer son agenda et à l’administration de suivre les réservations.</p>
+
+<h2>Fonctionnalités</h2>
+<ul>
+  <li>Gestion des patients.</li>
+  <li>Création et suivi des rendez-vous.</li>
+  <li>Gestion des créneaux disponibles.</li>
+  <li>Vues Admin, Médecin et Patient.</li>
+</ul>
+
+<h2>Objectif</h2>
+<p>L’objectif est de réduire les erreurs de planification et de rendre le suivi des rendez-vous plus simple pour le cabinet.</p>`
+      },
+      {
+        slug: 'stock',
+        title: 'Gestion de Stock (C# / SQL Server)',
+        date: '2024-06-01',
+        status: 'Terminé',
+        categories: ['Desktop'],
+        stack: ['C#', '.NET', 'WinForms', 'SQL Server'],
+        roles: 'Développement',
+        tags: ['Inventaire', 'Rapports', 'Utilisateurs'],
+        image: 'assets/stock/cover.png',
+        repo: '#',
+        demo: '#',
+        summary: 'Application desktop pour suivre les produits, les entrées, les sorties et les utilisateurs.',
+        kpis: [
+          { n: '0', l: 'Ruptures' },
+          { n: '4', l: 'Profils' },
+          { n: 'OK', l: 'Historique' }
+        ],
+        content: `
+<h2>Résumé</h2>
+<p>Cette application permet de gérer les mouvements de stock dans un environnement desktop avec C# et SQL Server.</p>
+
+<h2>Fonctionnalités</h2>
+<ul>
+  <li>Gestion des produits.</li>
+  <li>Entrées et sorties de stock.</li>
+  <li>Gestion des utilisateurs.</li>
+  <li>Historique des mouvements.</li>
+</ul>
+
+<h2>Résultat</h2>
+<p>Le projet offre une base fiable pour suivre les flux de stock et limiter les erreurs manuelles.</p>`
+      }
+    ].sort((a, b) => new Date(b.date) - new Date(a.date));
+
+    function slugify(text) {
+      return (text || '')
+        .trim()
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/\p{Diacritic}/gu, '')
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/(^-|-$)/g, '');
+    }
+
+    const params = new URLSearchParams(location.search);
+    const slug = params.get('slug') || PROJECTS[0].slug;
+    const idx = PROJECTS.findIndex((project) => project.slug === slug);
+    const project = PROJECTS[idx] || PROJECTS[0];
+
+    document.title = `${project.title} — Projet — MWILAMBWE NYOTA Esther`;
+    document.querySelector('meta[name="description"]').setAttribute('content', project.summary);
+
+    const ld = document.createElement('script');
+    ld.type = 'application/ld+json';
+    ld.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'CreativeWork',
+      name: project.title,
+      datePublished: project.date,
+      description: project.summary,
+      author: {
+        '@type': 'Person',
+        name: 'MWILAMBWE NYOTA Esther'
+      },
+      keywords: project.tags.join(', '),
+      about: project.categories.join(', ')
+    });
+    document.head.appendChild(ld);
+
+    document.getElementById('title').textContent = project.title;
+    document.getElementById('summary').textContent = project.summary;
+    document.getElementById('status').textContent = project.status;
+    document.getElementById('date').textContent = new Date(project.date).toLocaleDateString('fr-FR', { dateStyle: 'long' });
+    document.getElementById('cats').textContent = project.categories.join(' / ');
+    document.getElementById('stack').textContent = project.stack.join(', ');
+    document.getElementById('roles').textContent = project.roles;
+    document.getElementById('repo').href = project.repo;
+    document.getElementById('demo').href = project.demo;
+
+    const coverImg = document.getElementById('coverImg');
+    coverImg.src = project.image;
+    coverImg.alt = `Image du projet — ${project.title}`;
+
+    document.getElementById('tags').innerHTML = project.tags.map((tag) => `
+      <span class="chip px-2 py-1 rounded-full">#${tag}</span>
+    `).join('');
+
+    const [k1, k2, k3] = project.kpis || [];
+
+    if (k1) {
+      document.getElementById('kpi1').textContent = k1.n;
+      document.getElementById('kpi1l').textContent = k1.l;
+    }
+
+    if (k2) {
+      document.getElementById('kpi2').textContent = k2.n;
+      document.getElementById('kpi2l').textContent = k2.l;
+    }
+
+    if (k3) {
+      document.getElementById('kpi3').textContent = k3.n;
+      document.getElementById('kpi3l').textContent = k3.l;
+    }
+
+    const content = document.getElementById('content');
+    content.innerHTML = project.content || '<p>Contenu à venir.</p>';
+
+    const toc = document.getElementById('toc');
+
+    content.querySelectorAll('h2, h3').forEach((heading) => {
+      const id = slugify(heading.textContent);
+      heading.id = id;
+
+      const li = document.createElement('li');
+      li.innerHTML = `
+        <a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#${id}">
+          ${heading.tagName === 'H3' ? '— ' : ''}${heading.textContent}
+        </a>
+      `;
+
+      toc.appendChild(li);
+    });
+
+    document.getElementById('copyLink').addEventListener('click', () => {
+      navigator.clipboard.writeText(location.href).then(() => {
+        const button = document.getElementById('copyLink');
+        button.textContent = 'Lien copié ✓';
+
+        setTimeout(() => {
+          button.textContent = 'Copier le lien';
+        }, 1500);
+      });
+    });
+
+    document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+    document.getElementById('shareMail').href = `mailto:?subject=${encodeURIComponent(project.title)}&body=${encodeURIComponent(location.href)}`;
+
+    const prev = PROJECTS[idx + 1];
+    const next = PROJECTS[idx - 1];
+
+    document.getElementById('prevnext').innerHTML = `
+      ${prev ? `<a class="text-moss dark:text-emerald-300 font-semibold hover:underline" href="projet.html?slug=${encodeURIComponent(prev.slug)}">← ${prev.title}</a>` : ''}
+      ${prev && next ? ' • ' : ''}
+      ${next ? `<a class="text-moss dark:text-emerald-300 font-semibold hover:underline" href="projet.html?slug=${encodeURIComponent(next.slug)}">${next.title} →</a>` : ''}
+    `;
+  </script>
+</body>
+</html>

@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Confidentialité — MWILAMBWE NYOTA Esther</title>
+  <meta name="description" content="Politique de confidentialité du portfolio de MWILAMBWE NYOTA Esther : données collectées, finalités, durée de conservation, droits et préférences de confidentialité.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
+
+  <meta name="theme-color" content="#f7f1e8">
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Pré-thème -->
+  <script>
+    (function () {
+      const stored = localStorage.getItem('theme');
+      if (stored === 'dark') document.documentElement.classList.add('dark');
+      else document.documentElement.classList.remove('dark');
+    })();
+  </script>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'Avenir', 'Segoe UI', 'Roboto', 'Ubuntu', 'Cantarell', 'Noto Sans', 'Helvetica Neue', 'Arial', 'sans-serif']
+          },
+          colors: {
+            paper: '#f7f1e8',
+            cream: '#fffaf2',
+            ink: '#172033',
+            moss: '#3f6f5f',
+            mossDark: '#24483e',
+            clay: '#b66a45',
+            sand: '#e9dcc9',
+            night: '#0b1120'
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(23, 32, 51, 0.10)',
+            glow: '0 24px 70px rgba(79, 70, 229, 0.18)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS global -->
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <style>
+    .badge {
+      border: 1px solid rgba(23, 32, 51, .12);
+      background: rgba(255, 255, 255, .58);
+      padding: .35rem .7rem;
+      border-radius: 9999px;
+      font-size: .75rem;
+      font-weight: 700;
+    }
+
+    .dark .badge {
+      border-color: rgba(255, 255, 255, .12);
+      background: rgba(255, 255, 255, .06);
+    }
+
+    .privacy-body :is(h2, h3) {
+      scroll-margin-top: 6rem;
+    }
+
+    .privacy-link {
+      color: #3f6f5f;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .dark .privacy-link {
+      color: #6ee7b7;
+    }
+  </style>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Confidentialité — MWILAMBWE NYOTA Esther">
+  <meta property="og:description" content="Politique de confidentialité et préférences de cookies du portfolio.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="favicon.svg">
+  <meta property="og:locale" content="fr_FR">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"PrivacyPolicy",
+    "name":"Politique de confidentialité — MWILAMBWE NYOTA Esther",
+    "inLanguage":"fr",
+    "url":"confidentialite.html",
+    "description":"Politique de confidentialité du portfolio de MWILAMBWE NYOTA Esther."
+  }
+  </script>
+</head>
+
+<body class="font-sans bg-paper text-ink dark:bg-night dark:text-slate-100 antialiased paper-texture">
+  <a href="#contenu" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-slate-900 focus:px-3 focus:py-1 rounded">
+    Aller au contenu
+  </a>
+
+  <!-- Header séparé -->
+  <div id="site-header"></div>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="soft-blob -top-20 -left-24 w-80 h-80 bg-amber-200/70 dark:bg-indigo-700/30"></div>
+    <div class="soft-blob top-28 right-[-7rem] w-96 h-96 bg-emerald-200/60 dark:bg-emerald-600/20"></div>
+
+    <div class="max-w-6xl mx-auto px-4 py-16 sm:py-20">
+      <div class="grid md:grid-cols-[1fr_.75fr] gap-8 items-end">
+        <div>
+          <p class="section-label text-moss dark:text-emerald-300">Transparence</p>
+
+          <h1 class="mt-3 text-4xl sm:text-5xl font-extrabold tracking-tight">
+            Politique de confidentialité
+          </h1>
+
+          <p class="mt-4 max-w-3xl text-slate-700 dark:text-slate-300 leading-relaxed">
+            Cette page explique quelles données peuvent être traitées sur ce portfolio,
+            pourquoi elles le sont, comment les préférences sont stockées et comment me contacter.
+          </p>
+
+          <div class="mt-5 flex flex-wrap items-center gap-2 text-xs">
+            <span class="badge">Confidentialité</span>
+            <span class="badge">Cookies</span>
+            <span class="badge">Préférences locales</span>
+            <span id="lastUpdate" class="badge">Mise à jour</span>
+          </div>
+        </div>
+
+        <div class="natural-card rounded-[1.75rem] p-5">
+          <p class="text-sm text-slate-600 dark:text-slate-400">
+            Ce portfolio ne crée pas de compte utilisateur. Le formulaire de contact fonctionne par email.
+            Les préférences de thème et de cookies sont stockées localement dans votre navigateur.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-3">
+            <a href="#prefs" class="inline-flex text-moss dark:text-emerald-300 font-semibold hover:underline">
+              Gérer mes préférences
+            </a>
+            <button id="privacyPrintBtn" class="inline-flex text-moss dark:text-emerald-300 font-semibold hover:underline">
+              Imprimer
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="contenu" class="max-w-6xl mx-auto px-4 pb-16">
+    <div class="grid lg:grid-cols-4 gap-8">
+      <!-- SOMMAIRE -->
+      <aside class="lg:col-span-1">
+        <nav class="sticky top-24 natural-card rounded-[1.5rem] p-5">
+          <h2 class="text-sm font-extrabold">Sommaire</h2>
+
+          <ol class="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-400">
+            <li><a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#responsable">1. Responsable</a></li>
+            <li><a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#donnees">2. Données collectées</a></li>
+            <li><a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#finalites">3. Finalités</a></li>
+            <li><a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#duree">4. Conservation</a></li>
+            <li><a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#partage">5. Partage</a></li>
+            <li><a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#droits">6. Vos droits</a></li>
+            <li><a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#cookies">7. Cookies</a></li>
+            <li><a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#securite">8. Sécurité</a></li>
+            <li><a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#modifs">9. Modifications</a></li>
+            <li><a class="hover:text-moss dark:hover:text-emerald-300 transition" href="#prefs">10. Préférences</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <!-- CONTENU -->
+      <article class="lg:col-span-3 privacy-body prose prose-slate dark:prose-invert max-w-none natural-card rounded-[1.75rem] p-6 sm:p-8">
+        <section id="responsable">
+          <h2>1. Responsable du traitement</h2>
+          <p>
+            <strong>Nom :</strong> MWILAMBWE NYOTA Esther<br>
+            <strong>Email :</strong>
+            <a class="privacy-link" href="mailto:mwilambweesther532@gmail.com">mwilambweesther532@gmail.com</a>
+          </p>
+
+          <p>
+            Ce site est un portfolio personnel destiné à présenter mes projets, mes compétences
+            et mes coordonnées professionnelles.
+          </p>
+        </section>
+
+        <section id="donnees">
+          <h2>2. Données collectées</h2>
+
+          <ul>
+            <li>
+              <strong>Email de contact :</strong> si vous me contactez, les données envoyées
+              dans votre email peuvent inclure votre nom, votre adresse email et votre message.
+            </li>
+            <li>
+              <strong>Préférences locales :</strong> le mode clair/sombre et les préférences de cookies
+              peuvent être enregistrés dans le navigateur via <code>localStorage</code>.
+            </li>
+            <li>
+              <strong>Données techniques :</strong> l’hébergeur du site peut générer des logs techniques
+              comme l’adresse IP, le navigateur ou l’heure de consultation.
+            </li>
+            <li>
+              <strong>Analytics :</strong> aucune mesure d’audience n’est activée par défaut. Elle ne peut être activée
+              que si vous l’autorisez.
+            </li>
+          </ul>
+        </section>
+
+        <section id="finalites">
+          <h2>3. Finalités</h2>
+
+          <ul>
+            <li>Répondre à vos messages envoyés par email.</li>
+            <li>Améliorer la lisibilité du site grâce à la préférence de thème.</li>
+            <li>Assurer la sécurité et le bon fonctionnement technique du site.</li>
+            <li>Comprendre l’utilisation générale du site uniquement si les analytics sont autorisés.</li>
+          </ul>
+        </section>
+
+        <section id="duree">
+          <h2>4. Durées de conservation</h2>
+
+          <ul>
+            <li><strong>Messages de contact :</strong> conservés uniquement le temps nécessaire pour répondre et suivre l’échange.</li>
+            <li><strong>Préférence de thème :</strong> conservée dans le navigateur jusqu’à suppression par l’utilisateur.</li>
+            <li><strong>Préférences de confidentialité :</strong> conservées localement pendant environ 12 mois.</li>
+            <li><strong>Logs techniques :</strong> selon la politique de l’hébergeur utilisé.</li>
+          </ul>
+        </section>
+
+        <section id="partage">
+          <h2>5. Destinataires et partage</h2>
+
+          <p>
+            Les données ne sont pas vendues. Elles peuvent être traitées uniquement par les services nécessaires
+            au fonctionnement du site, par exemple l’hébergeur ou le service email utilisé pour répondre aux messages.
+          </p>
+
+          <p>
+            Si des outils externes sont ajoutés plus tard, cette page devra être mise à jour pour les mentionner clairement.
+          </p>
+        </section>
+
+        <section id="droits">
+          <h2>6. Vos droits</h2>
+
+          <p>
+            Vous pouvez demander l’accès, la correction ou la suppression des données personnelles que vous m’avez envoyées
+            en me contactant par email :
+            <a class="privacy-link" href="mailto:mwilambweesther532@gmail.com">mwilambweesther532@gmail.com</a>.
+          </p>
+
+          <p>
+            Pour une demande de suppression, vous pouvez utiliser ce lien :
+            <a class="privacy-link" href="mailto:mwilambweesther532@gmail.com?subject=Demande%20de%20suppression%20de%20donn%C3%A9es&body=Bonjour%2C%20je%20souhaite%20demander%20la%20suppression%20des%20donn%C3%A9es%20me%20concernant.">
+              demander une suppression
+            </a>.
+          </p>
+        </section>
+
+        <section id="cookies">
+          <h2>7. Cookies et stockage local</h2>
+
+          <p>
+            Ce site utilise principalement le stockage local du navigateur pour mémoriser :
+          </p>
+
+          <ul>
+            <li>le thème choisi : clair ou sombre ;</li>
+            <li>les préférences de confidentialité ;</li>
+            <li>le choix concernant les analytics, s’ils sont ajoutés plus tard.</li>
+          </ul>
+
+          <p>
+            Les analytics sont désactivés par défaut. Vous pouvez modifier vos préférences à tout moment
+            dans la section ci-dessous.
+          </p>
+        </section>
+
+        <section id="securite">
+          <h2>8. Sécurité</h2>
+
+          <p>
+            Le site suit une approche simple : limiter les données collectées, éviter les comptes utilisateurs,
+            ne pas stocker de mot de passe et utiliser uniquement les informations nécessaires au contact.
+          </p>
+        </section>
+
+        <section id="modifs">
+          <h2>9. Modifications</h2>
+
+          <p>
+            Cette politique peut être mise à jour si le site évolue, par exemple si un formulaire serveur,
+            un outil d’analytics ou un service externe est ajouté.
+          </p>
+        </section>
+
+        <section id="prefs">
+          <h2>10. Préférences de confidentialité</h2>
+
+          <p>
+            Vous pouvez gérer ici vos préférences. Elles sont stockées localement dans votre navigateur.
+          </p>
+
+          <div class="not-prose mt-5 natural-card rounded-[1.5rem] p-5">
+            <div class="flex items-center justify-between gap-4 py-2">
+              <div>
+                <div class="font-extrabold">Essentiels</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400">
+                  Nécessaires au fonctionnement du site : thème et consentement.
+                </div>
+              </div>
+
+              <span class="text-xs px-3 py-1 rounded-full border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5">
+                Toujours actif
+              </span>
+            </div>
+
+            <hr class="my-4 border-slate-900/10 dark:border-white/10">
+
+            <div class="flex items-center justify-between gap-4 py-2">
+              <div>
+                <div class="font-extrabold">Analytics</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400">
+                  Mesure d’audience anonyme, désactivée par défaut.
+                </div>
+              </div>
+
+              <label class="inline-flex items-center gap-2">
+                <input id="toggle-analytics" type="checkbox" class="h-4 w-4 rounded border-slate-300">
+                <span class="text-sm">Autoriser</span>
+              </label>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center gap-2">
+              <button id="savePrefs" class="rounded-full px-4 py-2 bg-moss text-white hover:bg-mossDark font-semibold">
+                Enregistrer
+              </button>
+
+              <button id="rejectAll" class="rounded-full px-4 py-2 border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 hover:bg-white dark:hover:bg-white/10 font-semibold">
+                Tout refuser
+              </button>
+
+              <button id="acceptAll" class="rounded-full px-4 py-2 border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 hover:bg-white dark:hover:bg-white/10 font-semibold">
+                Tout accepter
+              </button>
+            </div>
+
+            <p id="saved" class="text-xs text-emerald-600 dark:text-emerald-300 mt-3 hidden">
+              Préférences enregistrées ✓
+            </p>
+          </div>
+        </section>
+
+        <p class="text-xs text-slate-500 dark:text-slate-400 mt-8">
+          Cette page est un modèle informatif à adapter selon l’hébergement réel et les outils effectivement utilisés.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <!-- BANNIÈRE COOKIES -->
+  <div id="cookieBanner" class="fixed inset-x-0 bottom-0 z-50 hidden">
+    <div class="max-w-6xl mx-auto m-4 natural-card rounded-[1.5rem] p-4 backdrop-blur">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <p class="text-sm text-slate-700 dark:text-slate-300">
+          Ce site utilise des préférences essentielles comme le thème. Les analytics sont désactivés par défaut.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="cbPrefs" class="rounded-full px-4 py-2 border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 font-semibold">
+            Personnaliser
+          </button>
+
+          <button id="cbReject" class="rounded-full px-4 py-2 border border-slate-900/10 dark:border-white/10 bg-white/55 dark:bg-white/5 font-semibold">
+            Refuser
+          </button>
+
+          <button id="cbAccept" class="rounded-full px-4 py-2 bg-moss text-white hover:bg-mossDark font-semibold">
+            Accepter
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer séparé -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts globaux -->
+  <script src="assets/js/includes.js"></script>
+  <script src="assets/js/site.js"></script>
+
+  <script>
+    const updatedAt = '2026-07-04';
+    const lastUpdate = document.getElementById('lastUpdate');
+
+    if (lastUpdate) {
+      lastUpdate.textContent = 'Mise à jour : ' + new Date(updatedAt).toLocaleDateString('fr-FR', {
+        dateStyle: 'long'
+      });
+    }
+
+    document.getElementById('privacyPrintBtn')?.addEventListener('click', () => window.print());
+
+    const CONSENT_KEY = 'portfolio.consent.v1';
+    const DEFAULT_CONSENT = {
+      essential: true,
+      analytics: false,
+      ts: Date.now()
+    };
+
+    function readConsent() {
+      try {
+        const value = JSON.parse(localStorage.getItem(CONSENT_KEY));
+        return value || null;
+      } catch (error) {
+        return null;
+      }
+    }
+
+    function writeConsent(consent) {
+      localStorage.setItem(CONSENT_KEY, JSON.stringify({
+        essential: true,
+        analytics: !!consent.analytics,
+        ts: Date.now()
+      }));
+
+      maybeLoadAnalytics();
+    }
+
+    function syncPrefsUI() {
+      const consent = readConsent() || DEFAULT_CONSENT;
+      const toggle = document.getElementById('toggle-analytics');
+
+      if (toggle) {
+        toggle.checked = !!consent.analytics;
+      }
+    }
+
+    function showBannerIfNeeded() {
+      const banner = document.getElementById('cookieBanner');
+      const consent = readConsent();
+
+      if (!banner) return;
+
+      if (!consent) banner.classList.remove('hidden');
+      else banner.classList.add('hidden');
+    }
+
+    function showSavedMessage(message) {
+      const saved = document.getElementById('saved');
+
+      if (!saved) return;
+
+      saved.textContent = message || 'Préférences enregistrées ✓';
+      saved.classList.remove('hidden');
+
+      setTimeout(() => {
+        saved.classList.add('hidden');
+      }, 1800);
+    }
+
+    document.getElementById('savePrefs')?.addEventListener('click', () => {
+      const toggle = document.getElementById('toggle-analytics');
+
+      writeConsent({
+        essential: true,
+        analytics: !!toggle?.checked
+      });
+
+      showSavedMessage('Préférences enregistrées ✓');
+      showBannerIfNeeded();
+    });
+
+    document.getElementById('rejectAll')?.addEventListener('click', () => {
+      writeConsent({
+        essential: true,
+        analytics: false
+      });
+
+      syncPrefsUI();
+      showSavedMessage('Analytics désactivés ✓');
+      showBannerIfNeeded();
+    });
+
+    document.getElementById('acceptAll')?.addEventListener('click', () => {
+      writeConsent({
+        essential: true,
+        analytics: true
+      });
+
+      syncPrefsUI();
+      showSavedMessage('Analytics activés ✓');
+      showBannerIfNeeded();
+    });
+
+    document.getElementById('cbPrefs')?.addEventListener('click', () => {
+      document.getElementById('cookieBanner')?.classList.add('hidden');
+      document.getElementById('prefs')?.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('cbReject')?.addEventListener('click', () => {
+      writeConsent({
+        essential: true,
+        analytics: false
+      });
+
+      syncPrefsUI();
+      showBannerIfNeeded();
+    });
+
+    document.getElementById('cbAccept')?.addEventListener('click', () => {
+      writeConsent({
+        essential: true,
+        analytics: true
+      });
+
+      syncPrefsUI();
+      showBannerIfNeeded();
+    });
+
+    function maybeLoadAnalytics() {
+      const consent = readConsent();
+
+      if (!consent || !consent.analytics) return;
+
+      // Placeholder :
+      // Ajoutez ici votre script d’analytics uniquement si vous utilisez réellement un outil.
+      // Exemple Plausible ou Google Analytics à configurer plus tard.
+    }
+
+    syncPrefsUI();
+    showBannerIfNeeded();
+    maybeLoadAnalytics();
+  </script>
+</body>
+</html>
